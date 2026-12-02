@@ -1,133 +1,2883 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#073b50"><meta name="description" content="Media belajar interaktif Dasar-Dasar Perikanan: Morfologi dan Anatomi Ikan.">
-<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg">
-<title>SAHABAT PERIKANAN</title>
-<style>
-:root{--navy:#073b50;--blue:#087e9e;--aqua:#dff5f5;--gold:#f4c96b;--ink:#173444;--muted:#607987;--paper:#f4f9fb;--white:#fff;--green:#17845b;--red:#c44b4b}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;color:var(--ink)}
-header{background:linear-gradient(135deg,#062f45,#087e9e);color:white;padding:22px 18px 24px;border-radius:0 0 26px 26px}
-.top{display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:10px}.logo{font-size:30px;background:#ffffff20;border-radius:14px;padding:8px}.brand h1{font-size:18px;letter-spacing:.7px;margin:0}.brand small{opacity:.8}
-header h2{font-size:24px;line-height:1.15;margin:22px 0 7px}header p{margin:0;color:#e0f5fa;font-size:14px}
-main{max-width:850px;margin:auto;padding:16px 14px 90px}.nav{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 0 16px}
-.nav button{border:0;border-radius:12px;background:white;padding:11px 4px;color:var(--navy);font-weight:700;font-size:12px;box-shadow:0 2px 9px #0b496011}
-.nav button.active{background:var(--navy);color:white}
-.panel{display:none}.panel.active{display:block}.card{background:white;border-radius:18px;padding:17px;margin:0 0 13px;box-shadow:0 4px 18px #143d4c0b;border:1px solid #e5eef1}
-h3{margin:0 0 10px;color:var(--navy);font-size:19px}h4{margin:16px 0 6px;color:#08617b}p{line-height:1.58;margin:8px 0}li{line-height:1.55;margin:5px 0}.muted{color:var(--muted);font-size:13px}.pill{display:inline-block;background:var(--aqua);color:#07556d;padding:5px 10px;border-radius:30px;font-size:12px;font-weight:700}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px}.tile{background:#f2fafb;border:1px solid #dceff1;border-radius:14px;padding:13px}.tile b{display:block;color:var(--navy);margin:4px 0}
-button,.btn{cursor:pointer;border:0;border-radius:12px;padding:12px 15px;background:var(--blue);color:white;font-weight:700;font-size:14px}
-button.secondary{background:#e8f3f5;color:var(--navy)}button.gold{background:var(--gold);color:#243d49}button:disabled{opacity:.5;cursor:not-allowed}
-input,select{width:100%;padding:12px;border:1px solid #cbdde3;border-radius:11px;font:inherit;margin:5px 0 12px;background:white;color:var(--ink)}
-label{font-size:13px;font-weight:700;color:#315364}
-.video{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:13px;background:#092f40;margin:10px 0}
-.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.quizopt{display:block;width:100%;text-align:left;margin:8px 0;background:#f1f7f9;color:var(--ink);border:1px solid #dbe9ed}
-.quizopt.chosen{background:#d8f1f5;border-color:#087e9e}.progress{height:9px;background:#e5eef1;border-radius:9px;overflow:hidden;margin:12px 0}.progress span{display:block;height:100%;background:#13a0a2;width:0}
-.score{font-size:44px;font-weight:800;color:var(--blue);text-align:center}.notice{padding:12px;background:#fff7df;border-radius:12px;font-size:13px}
-table{border-collapse:collapse;width:100%;font-size:13px}td,th{border-bottom:1px solid #e5edf0;padding:8px;text-align:left}
-footer{text-align:center;color:#78909a;font-size:12px;padding:20px}
-@media(min-width:650px){header{padding:28px max(24px,calc((100% - 820px)/2)) 30px}.nav{grid-template-columns:repeat(6,1fr)}}
-</style>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EduDrive Portal - Sistem Nilai Murid &amp; Manajemen Sekolah</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        }
+        @media print {
+            .no-print {
+                display: none !important;
+            }
+            body {
+                background: #ffffff !important;
+            }
+        }
+    </style>
 </head>
-<body>
-<header><div class="top"><div class="brand"><div class="logo">🐟</div><div><h1>SAHABAT PERIKANAN</h1><small>Belajar • Mengamati • Memahami</small></div></div><button id="installBtn" class="gold" hidden>＋ Pasang</button></div>
-<h2>Kenali Ikan dari Luar hingga ke Dalam</h2><p>Media belajar interaktif · Dasar-Dasar Perikanan · Morfologi dan Anatomi Ikan</p></header>
-<main>
-<nav class="nav">
-<button class="active" data-tab="beranda">🏠 Beranda</button><button data-tab="materi">📘 Materi</button><button data-tab="video">▶ Video</button><button data-tab="game">🎮 Game</button><button data-tab="hasil">🏆 Hasil</button><button data-tab="tentang">ℹ️ Panduan</button>
-</nav>
-<section id="beranda" class="panel active">
-<div class="card"><span class="pill">SELAMAT DATANG</span><h3>Halo, Sahabat Perikanan! 👋</h3><p>Melalui aplikasi ini, kamu akan mempelajari bentuk tubuh ikan, bagian-bagian luar, organ dalam, serta fungsi setiap organ. Setelah belajar, uji pemahamanmu melalui game 25 soal.</p><button onclick="showTab('materi')">Mulai belajar →</button></div>
-<div class="grid">
-<div class="tile">📗<b>12 pokok bahasan</b><span class="muted">Morfologi, organ, dan sistem tubuh ikan.</span></div>
-<div class="tile">🎬<b>Video YouTube</b><span class="muted">Materi dan pengamatan pembedahan.</span></div>
-<div class="tile">🧠<b>25 soal</b><span class="muted">Skor otomatis maksimal 100.</span></div>
-<div class="tile">📊<b>Rekap hasil</b><span class="muted">Identitas dan hasil tersimpan di perangkat.</span></div>
-</div>
-<div class="card"><h3>Tujuan Pembelajaran</h3><ol><li>Mengidentifikasi bagian morfologi ikan dan menjelaskan fungsinya.</li><li>Mengidentifikasi organ-organ dalam tubuh ikan.</li><li>Menjelaskan hubungan struktur organ dengan fungsi sistem tubuh ikan.</li><li>Menghubungkan bentuk tubuh ikan dengan habitat dan kebiasaan hidupnya.</li></ol></div>
-</section>
-<section id="materi" class="panel">
-<div class="card"><span class="pill">MATERI 1</span><h3>Morfologi Ikan: Struktur Bagian Luar</h3>
-<p><b>Morfologi ikan</b> adalah ilmu yang mempelajari bentuk, ukuran, warna, dan ciri-ciri bagian luar tubuh ikan. Pengamatan morfologi membantu mengenali jenis ikan dan memahami penyesuaiannya terhadap lingkungan.</p>
-<h4>A. Bentuk tubuh ikan</h4><ul><li><b>Fusiform (torpedo):</b> ramping dan meruncing di kedua ujung, membantu berenang cepat, misalnya tuna.</li><li><b>Compressed (pipih ke samping):</b> tubuh pipih dari sisi kiri ke kanan, misalnya nila.</li><li><b>Depressed (pipih ke arah atas-bawah):</b> tubuh melebar dan pipih, umum pada ikan dasar seperti pari.</li><li><b>Anguilliform (seperti ular):</b> panjang dan lentur, misalnya belut.</li></ul>
-<h4>B. Tiga bagian utama tubuh</h4><ul><li><b>Kepala (caput):</b> dari ujung moncong sampai belakang tutup insang (operkulum).</li><li><b>Badan (trunk):</b> dari belakang operkulum sampai anus.</li><li><b>Ekor (cauda):</b> dari belakang anus sampai ujung sirip ekor.</li></ul>
-<h4>C. Sirip dan fungsinya</h4><ul><li><b>Sirip punggung (dorsal):</b> menjaga kestabilan dan membantu manuver.</li><li><b>Sirip dada (pectoral):</b> membantu mengatur arah, mengerem, dan menjaga posisi.</li><li><b>Sirip perut (pelvic):</b> membantu keseimbangan dan manuver.</li><li><b>Sirip dubur (anal):</b> membantu kestabilan tubuh.</li><li><b>Sirip ekor (caudal):</b> sumber dorongan utama pada banyak ikan.</li></ul>
-<h4>D. Bagian luar lainnya</h4><ul><li><b>Mulut:</b> mengambil makanan; posisinya dapat terminal (di ujung), superior (mengarah ke atas), atau inferior/subterminal (mengarah ke bawah atau agak ke bawah).</li><li><b>Mata:</b> membantu penglihatan dan mendeteksi lingkungan.</li><li><b>Operkulum:</b> tutup insang pada ikan bertulang sejati; membantu melindungi insang dan menggerakkan air melewatinya.</li><li><b>Gurat sisi (linea lateralis):</b> organ sensorik untuk mendeteksi getaran dan perubahan gerakan air.</li><li><b>Sisik:</b> melindungi tubuh. Tipe umum: sikloid (halus membulat), stenoid/ctenoid (tepi bergerigi halus), ganoid (keras seperti belah ketupat), dan placoid (seperti gigi pada ikan bertulang rawan).</li><li><b>Lendir:</b> mengurangi gesekan, membantu perlindungan kulit, dan menjadi penghalang terhadap sebagian patogen.</li></ul></div>
-<div class="card"><span class="pill">MATERI 2</span><h3>Anatomi Ikan: Struktur Bagian Dalam</h3>
-<p><b>Anatomi ikan</b> mempelajari susunan organ dan hubungan antarbagian tubuh. Organ-organ bekerja sama membentuk sistem tubuh.</p>
-<h4>A. Organ penting dan fungsinya</h4><ul><li><b>Insang:</b> tempat pertukaran gas; oksigen terlarut masuk ke darah dan karbon dioksida dilepaskan ke air.</li><li><b>Jantung:</b> memompa darah. Pada ikan umumnya jantung memiliki dua ruang utama, satu atrium dan satu ventrikel, dengan bagian pendukung di sekitarnya.</li><li><b>Hati:</b> membantu metabolisme, penyimpanan zat makanan, dan menghasilkan empedu.</li><li><b>Lambung:</b> menampung dan mencerna makanan pada ikan yang memilikinya.</li><li><b>Usus:</b> melanjutkan pencernaan dan menyerap sari makanan.</li><li><b>Ginjal:</b> membantu membuang sisa metabolisme dan mengatur keseimbangan air serta garam.</li><li><b>Gelembung renang:</b> membantu mengatur daya apung pada banyak ikan bertulang sejati; tidak dimiliki semua ikan.</li><li><b>Limpa:</b> berperan dalam fungsi darah dan pertahanan tubuh.</li><li><b>Gonad (ovarium/testis):</b> menghasilkan sel kelamin untuk reproduksi.</li><li><b>Otak dan sumsum tulang belakang:</b> mengatur koordinasi dan respons tubuh.</li></ul>
-<h4>B. Sistem tubuh ikan</h4><ul><li><b>Pencernaan:</b> makanan masuk melalui mulut, melewati rongga mulut dan saluran pencernaan; umumnya berlanjut ke lambung (jika ada), usus, lalu keluar melalui anus. Hati dan pankreas membantu proses pencernaan.</li><li><b>Pernapasan:</b> air melewati insang; oksigen berdifusi ke pembuluh darah insang, sedangkan karbon dioksida keluar ke air.</li><li><b>Peredaran darah:</b> sistem peredaran darah tertutup dan umumnya satu kali melewati jantung dalam satu putaran: jantung → insang → seluruh tubuh → jantung.</li><li><b>Ekskresi dan osmoregulasi:</b> ginjal dan insang membantu mengeluarkan sisa metabolisme serta menjaga keseimbangan air dan garam.</li><li><b>Reproduksi:</b> kebanyakan ikan berkembang biak secara seksual; banyak spesies bertelur dengan pembuahan eksternal, tetapi cara reproduksi berbeda antarspesies.</li><li><b>Gerak dan rangka:</b> otot menghasilkan gerakan, rangka menopang dan melindungi organ, sedangkan sirip membantu mengarahkan gerakan.</li></ul></div>
-<div class="card"><span class="pill">MATERI 3</span><h3>Menghubungkan Bentuk dengan Habitat</h3><ul><li>Ikan yang berenang cepat di perairan terbuka cenderung berbentuk torpedo agar hambatan air lebih kecil.</li><li>Ikan yang hidup di sela tumbuhan atau terumbu dapat memiliki tubuh pipih untuk bermanuver.</li><li>Ikan dasar dapat memiliki tubuh pipih atau bentuk yang membantu berdiam di dekat substrat.</li><li>Bentuk mulut dan susunan gigi berkaitan dengan jenis serta cara memperoleh makanan.</li><li>Struktur ikan berbeda menurut spesies, habitat, makanan, dan cara hidupnya.</li></ul><div class="notice"><b>Ingat:</b> Morfologi = bentuk/bagian luar. Anatomi = susunan organ/bagian dalam. Fisiologi = cara kerja fungsi tubuh.</div></div>
-</section>
-<section id="video" class="panel">
-<div class="card"><h3>🎬 Video Pembelajaran</h3><p class="muted">Putar video saat perangkat terhubung ke internet. Video berasal dari YouTube dan dapat berubah ketersediaannya mengikuti pemilik kanal.</p>
-<h4>1. Morfologi ikan</h4><p>Mengamati bentuk dan bagian luar tubuh ikan.</p><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ujRNLvIZehU" title="Morfologi Ikan" allowfullscreen loading="lazy"></iframe></div><a href="https://www.youtube.com/watch?v=ujRNLvIZehU" target="_blank" rel="noopener">Buka di YouTube ↗</a>
-<h4>2. Anatomi dan fisiologi ikan</h4><p>Mengenal organ dan fungsi sistem tubuh ikan.</p><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/PTIAohP8KyE" title="Anatomi dan Fisiologi Ikan" allowfullscreen loading="lazy"></iframe></div><a href="https://www.youtube.com/watch?v=PTIAohP8KyE" target="_blank" rel="noopener">Buka di YouTube ↗</a>
-<h4>3. Pengamatan morfologi dan pembedahan ikan layang</h4><p>Contoh pengamatan bagian luar dan organ dalam ikan.</p><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/D2Czil1OA7I" title="Morfologi dan Anatomi Ikan Layang" allowfullscreen loading="lazy"></iframe></div><a href="https://www.youtube.com/watch?v=D2Czil1OA7I" target="_blank" rel="noopener">Buka di YouTube ↗</a>
-<h4>4. Anatomi dan fisiologi ikan untuk pengolahan dan mutu</h4><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/uwhbz_6hAQo" title="Video Anatomi dan Fisiologi Ikan" allowfullscreen loading="lazy"></iframe></div><a href="https://www.youtube.com/watch?v=uwhbz_6hAQo" target="_blank" rel="noopener">Buka di YouTube ↗</a>
-</div></section>
-<section id="game" class="panel">
-<div class="card" id="identity"><span class="pill">GAME EDUKASI · 25 SOAL</span><h3>Siap Menguji Pemahamanmu?</h3><p>Isi identitas dengan benar sebelum memulai. Setiap soal memiliki satu jawaban paling tepat. Jawaban benar bernilai 4 poin.</p>
-<label for="student">Nama lengkap siswa</label><input id="student" placeholder="Masukkan nama lengkap" autocomplete="name">
-<label for="classroom">Kelas</label><select id="classroom"><option value="">Pilih kelas</option><option>X AP 1</option><option>X AP 2</option><option>X AP 3</option><option>XI AP</option><option>XII AP</option><option>Lainnya</option></select>
-<label for="school">Asal sekolah</label><input id="school" placeholder="Nama sekolah">
-<button id="startQuiz">Mulai Game →</button></div>
-<div class="card" id="quizBox" hidden><div class="top"><span class="pill" id="qCount">Soal 1/25</span><b id="liveScore">Skor sementara: 0</b></div><div class="progress"><span id="progress"></span></div><h3 id="question"></h3><div id="options"></div><p id="feedback" class="muted"></p><button id="nextQuestion" disabled>Soal berikutnya →</button></div>
-<div class="card" id="resultBox" hidden><span class="pill">HASIL GAME</span><h3>Permainan selesai!</h3><div class="score" id="finalScore">0</div><p style="text-align:center">Nilai akhir</p><div id="resultDetail"></div><button id="retry" class="secondary">Kerjakan kembali</button> <button id="saveCsv" class="gold">Unduh hasil CSV</button></div>
-</section>
-<section id="hasil" class="panel"><div class="card"><h3>🏆 Rekap Hasil Belajar</h3><p class="muted">Riwayat tersimpan di penyimpanan browser pada perangkat ini. Data tidak otomatis terkirim ke guru atau perangkat lain.</p><div id="history"></div><button class="secondary" id="exportAll">Unduh seluruh rekap CSV</button> <button class="secondary" id="clearHistory">Hapus riwayat di perangkat ini</button></div></section>
-<section id="tentang" class="panel"><div class="card"><h3>Panduan Penggunaan</h3><ol><li>Buka menu Materi dan pelajari setiap pokok bahasan.</li><li>Buka menu Video untuk melihat contoh visual. Koneksi internet diperlukan.</li><li>Pilih Game, isi nama, kelas, dan sekolah.</li><li>Jawab 25 soal satu per satu. Jawaban tidak dapat diubah setelah dikunci.</li><li>Setelah selesai, periksa nilai dan unduh hasil jika diperlukan.</li></ol><h4>Arti predikat nilai</h4><ul><li>86–100: Sangat Baik</li><li>76–85: Baik</li><li>66–75: Cukup</li><li>0–65: Perlu Bimbingan</li></ul><div class="notice"><b>Catatan guru:</b> Hasil game disimpan lokal pada browser/perangkat siswa. Untuk rekap kelas terpusat, file CSV perlu dikumpulkan oleh guru atau aplikasi perlu dihubungkan ke layanan database.</div><h4>Instalasi di Android</h4><ol><li>Unggah folder aplikasi ke layanan hosting HTTPS (misalnya GitHub Pages atau Netlify).</li><li>Buka alamat situs tersebut menggunakan Chrome Android.</li><li>Tekan tombol <b>Pasang</b> jika muncul, atau menu Chrome ⋮ → Tambahkan ke layar utama / Instal aplikasi.</li><li>Jalankan ikon SAHABAT PERIKANAN dari layar utama.</li></ol><p class="muted">Aplikasi dan materi teks dapat dibuka setelah pernah dimuat dan tersimpan di perangkat. Video YouTube tetap memerlukan internet.</p></div></section>
-<footer>SAHABAT PERIKANAN · Media Pembelajaran Dasar-Dasar Perikanan</footer>
-</main>
-<script>
-const tabs=document.querySelectorAll('[data-tab]');
-function showTab(id){document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('active',p.id===id));tabs.forEach(b=>b.classList.toggle('active',b.dataset.tab===id));if(id==='hasil')renderHistory();window.scrollTo({top:0,behavior:'smooth'})}
-tabs.forEach(b=>b.addEventListener('click',()=>showTab(b.dataset.tab)));
-const questions=[
-["Apa yang dimaksud dengan morfologi ikan?",["Ilmu yang mempelajari bentuk dan bagian luar tubuh ikan","Ilmu yang mempelajari zat kimia air saja","Ilmu yang mempelajari penyakit manusia","Ilmu yang mempelajari dasar perairan"],0,"Morfologi membahas bentuk, ukuran, warna, dan ciri bagian luar tubuh."],
-["Bagian kepala ikan umumnya dibatasi sampai bagian belakang ....",["Sirip ekor","Tutup insang (operkulum)","Sirip dubur","Gurat sisi"],1,"Kepala membentang dari ujung moncong sampai belakang operkulum."],
-["Sirip yang menjadi sumber dorongan utama saat ikan berenang pada banyak ikan adalah ....",["Sirip dada","Sirip perut","Sirip ekor","Sirip dubur"],2,"Gerakan sirip ekor menghasilkan dorongan untuk maju."],
-["Sirip punggung terutama membantu ikan untuk ....",["Menjaga kestabilan tubuh","Mencerna makanan","Mengambil oksigen","Menghasilkan telur"],0,"Sirip punggung membantu menjaga kestabilan dan manuver."],
-["Organ sensorik yang mendeteksi getaran dan gerakan air adalah ....",["Lambung","Gurat sisi","Hati","Gelembung renang"],1,"Gurat sisi atau linea lateralis mendeteksi getaran/perubahan gerakan air."],
-["Ikan tuna yang tubuhnya ramping seperti torpedo memiliki bentuk ....",["Depressed","Fusiform","Anguilliform","Bulat pipih"],1,"Bentuk fusiform mengurangi hambatan air dan sesuai untuk berenang cepat."],
-["Mulut yang terletak tepat di ujung bagian depan kepala disebut ....",["Terminal","Superior","Inferior","Subterminal"],0,"Mulut terminal berada di ujung depan kepala."],
-["Fungsi utama sisik pada ikan adalah ....",["Membantu menghasilkan suara","Melindungi tubuh","Memompa darah","Menyaring oksigen"],1,"Sisik menjadi pelindung bagian luar tubuh ikan."],
-["Tutup insang pada ikan bertulang sejati disebut ....",["Operkulum","Ovarium","Ventrikel","Rektum"],0,"Operkulum melindungi insang dan membantu aliran air melewatinya."],
-["Lendir pada permukaan tubuh ikan berguna antara lain untuk ....",["Meningkatkan gesekan air","Mengurangi gesekan dan membantu perlindungan","Menggantikan fungsi jantung","Mencerna makanan"],1,"Lendir mengurangi gesekan dan menjadi salah satu pelindung permukaan tubuh."],
-["Anatomi ikan mempelajari ....",["Warna air","Susunan organ dan bagian dalam tubuh","Cuaca di sekitar kolam","Jenis pakan buatan saja"],1,"Anatomi mempelajari struktur dan susunan organ tubuh."],
-["Organ utama tempat pertukaran oksigen dan karbon dioksida pada ikan adalah ....",["Hati","Insang","Ginjal","Limpa"],1,"Pertukaran gas berlangsung pada permukaan insang."],
-["Organ yang memompa darah ke seluruh tubuh ikan adalah ....",["Jantung","Lambung","Ovarium","Usus"],0,"Jantung memompa darah dalam sistem peredaran darah."],
-["Pada umumnya jantung ikan memiliki dua ruang utama, yaitu ....",["Dua atrium","Atrium dan ventrikel","Dua ventrikel","Satu atrium dan dua ventrikel"],1,"Ruang utama jantung ikan umumnya terdiri atas satu atrium dan satu ventrikel."],
-["Organ yang membantu metabolisme dan menghasilkan empedu adalah ....",["Hati","Insang","Gelembung renang","Otak"],0,"Hati berperan dalam metabolisme dan menghasilkan empedu."],
-["Penyerapan sari-sari makanan terutama berlangsung di ....",["Sirip","Usus","Operkulum","Gurat sisi"],1,"Usus melanjutkan pencernaan dan menyerap nutrisi."],
-["Organ yang membantu mengatur keseimbangan air dan garam serta membuang sisa metabolisme adalah ....",["Ginjal","Sirip ekor","Mata","Lambung"],0,"Ginjal bersama insang berperan dalam ekskresi dan osmoregulasi."],
-["Gelembung renang pada banyak ikan bertulang sejati berfungsi untuk ....",["Mengatur daya apung","Menghasilkan sel telur","Mencerna protein","Mengalirkan darah"],0,"Gelembung renang membantu ikan mempertahankan posisi/kedalaman di air."],
-["Organ reproduksi penghasil sel telur pada ikan betina disebut ....",["Testis","Ovarium","Ginjal","Limpa"],1,"Ovarium menghasilkan sel telur."],
-["Urutan sederhana aliran darah pada ikan adalah ....",["Jantung–insang–tubuh–jantung","Insang–usus–jantung–hati","Jantung–usus–insang–paru-paru","Tubuh–lambung–jantung–insang"],0,"Darah dari jantung menuju insang untuk mengambil oksigen, lalu ke tubuh dan kembali ke jantung."],
-["Mengapa ikan yang hidup di perairan terbuka dan berenang cepat sering berbentuk torpedo?",["Agar mudah berjalan di darat","Untuk mengurangi hambatan air","Agar tidak membutuhkan insang","Supaya tidak memiliki sisik"],1,"Bentuk fusiform membantu mengurangi hambatan saat berenang."],
-["Jika insang ikan mengalami kerusakan berat, fungsi yang paling terganggu adalah ....",["Pertukaran gas","Pembentukan sisik","Penglihatan","Pencernaan di usus"],0,"Insang merupakan organ utama pertukaran gas pada ikan."],
-["Ikan yang sering mencari makanan di dasar perairan dapat memiliki mulut mengarah ke bawah. Hal ini berkaitan dengan ....",["Cara memperoleh makanan","Warna air","Jumlah sirip punggung","Bentuk gelembung renang"],0,"Posisi mulut dapat menjadi penyesuaian terhadap cara ikan mengambil makanan."],
-["Mengapa bentuk tubuh ikan berbeda-beda antarspesies?",["Semua ikan hidup pada habitat yang sama","Dipengaruhi habitat, makanan, dan cara hidup","Karena semua ikan memiliki organ berbeda total","Karena ikan tidak dapat beradaptasi"],1,"Bentuk tubuh berkaitan dengan habitat, jenis makanan, dan pola hidup."],
-["Pernyataan yang tepat tentang morfologi dan anatomi adalah ....",["Morfologi bagian luar, anatomi susunan bagian dalam","Morfologi organ dalam, anatomi warna air","Keduanya hanya mempelajari makanan","Keduanya berarti cara ikan berenang"],0,"Morfologi berfokus pada bentuk luar, sedangkan anatomi pada susunan struktur tubuh/organ."]
-];
-let current=0,answers=[],studentData={},lastResult=null;
-const $=id=>document.getElementById(id);
-$('startQuiz').onclick=()=>{let name=$('student').value.trim(),cl=$('classroom').value,school=$('school').value.trim();if(!name||!cl||!school){alert('Lengkapi nama, kelas, dan asal sekolah terlebih dahulu.');return}studentData={name,cl,school};current=0;answers=[];$('identity').hidden=true;$('resultBox').hidden=true;$('quizBox').hidden=false;renderQuestion()};
-function renderQuestion(){let q=questions[current];$('qCount').textContent=`Soal ${current+1}/25`;$('liveScore').textContent=`Skor sementara: ${answers.filter((a,i)=>a===questions[i][2]).length*4}`;$('progress').style.width=(current/25*100)+'%';$('question').textContent=q[0];$('feedback').textContent='Pilih satu jawaban yang paling tepat.';$('options').innerHTML='';q[1].forEach((o,i)=>{let b=document.createElement('button');b.className='quizopt';b.textContent=String.fromCharCode(65+i)+'. '+o;b.onclick=()=>choose(i);$('options').appendChild(b)});$('nextQuestion').disabled=true;$('nextQuestion').textContent=current===24?'Lihat hasil →':'Soal berikutnya →'}
-function choose(i){if(answers[current]!==undefined)return;answers[current]=i;let q=questions[current];[...$('options').children].forEach((b,j)=>{b.disabled=true;if(j===q[2])b.style.borderColor='#17845b';if(j===i)b.classList.add('chosen')});let ok=i===q[2];$('feedback').textContent=(ok?'Benar! ':'Belum tepat. ')+q[3];$('liveScore').textContent=`Skor sementara: ${answers.filter((a,k)=>a===questions[k][2]).length*4}`;$('nextQuestion').disabled=false}
-$('nextQuestion').onclick=()=>{if(current<24){current++;renderQuestion()}else finishQuiz()};
-function finishQuiz(){let correct=answers.filter((a,i)=>a===questions[i][2]).length,score=correct*4;let pred=score>=86?'Sangat Baik':score>=76?'Baik':score>=66?'Cukup':'Perlu Bimbingan';lastResult={...studentData,correct,wrong:25-correct,score,pred,date:new Date().toLocaleString('id-ID')};let h=JSON.parse(localStorage.getItem('sahabatResults')||'[]');h.unshift(lastResult);localStorage.setItem('sahabatResults',JSON.stringify(h));$('quizBox').hidden=true;$('resultBox').hidden=false;$('finalScore').textContent=score;$('resultDetail').innerHTML=`<p><b>Nama:</b> ${esc(studentData.name)}<br><b>Kelas:</b> ${esc(studentData.cl)}<br><b>Sekolah:</b> ${esc(studentData.school)}</p><div class="grid"><div class="tile"><b>${correct}</b><span class="muted">Jawaban benar</span></div><div class="tile"><b>${25-correct}</b><span class="muted">Jawaban salah</span></div><div class="tile"><b>${pred}</b><span class="muted">Predikat</span></div></div>`;$('progress').style.width='100%'}
-function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-$('retry').onclick=()=>{$('resultBox').hidden=true;$('identity').hidden=false;$('student').value=studentData.name;$('classroom').value=studentData.cl;$('school').value=studentData.school}
-function csv(rows){return rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\r\n')}
-function downloadCsv(data,name){let blob=new Blob(['\ufeff'+csv([['Nama','Kelas','Sekolah','Benar','Salah','Nilai','Predikat','Waktu'],...data.map(x=>[x.name,x.cl,x.school,x.correct,x.wrong,x.score,x.pred,x.date])])],{type:'text/csv;charset=utf-8'});let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();URL.revokeObjectURL(a.href)}
-$('saveCsv').onclick=()=>lastResult&&downloadCsv([lastResult],'hasil-game-sahabat-perikanan.csv');
-function renderHistory(){let h=JSON.parse(localStorage.getItem('sahabatResults')||'[]');$('history').innerHTML=h.length?`<table><thead><tr><th>Nama</th><th>Kelas</th><th>Nilai</th><th>Predikat</th></tr></thead><tbody>${h.map(x=>`<tr><td>${esc(x.name)}</td><td>${esc(x.cl)}</td><td><b>${x.score}</b></td><td>${esc(x.pred)}</td></tr>`).join('')}</tbody></table>`:'<p class="muted">Belum ada hasil game yang tersimpan.</p>'}
-$('exportAll').onclick=()=>downloadCsv(JSON.parse(localStorage.getItem('sahabatResults')||'[]'),'rekap-sahabat-perikanan.csv');
-$('clearHistory').onclick=()=>{if(confirm('Hapus seluruh riwayat hasil dari perangkat ini?')){localStorage.removeItem('sahabatResults');renderHistory()}};
-let deferredPrompt;$('installBtn').hidden=true;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredPrompt=e;$('installBtn').hidden=false});$('installBtn').onclick=async()=>{if(deferredPrompt){deferredPrompt.prompt();await deferredPrompt.userChoice;deferredPrompt=null;$('installBtn').hidden=true}else alert('Gunakan menu Chrome ⋮ lalu pilih Instal aplikasi atau Tambahkan ke layar utama.')};
-if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
-</script>
-</body></html>
+<body class="bg-slate-50 text-slate-900 min-h-screen flex flex-col">
+    <!-- Top Header & Navigasi Utama -->
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-30 no-print">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
+            <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-blue-600 text-white font-extrabold flex items-center justify-center shadow-sm">
+                        ED
+                    </div>
+                    <div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <h1 class="text-base sm:text-lg font-bold text-slate-900 leading-tight">EduDrive Portal</h1>
+                            <span id="syncStatusBadge" class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-semibold">
+                                Drive Sync: Aktif
+                            </span>
+                        </div>
+                        <p class="text-xs text-slate-500">Rekap Nilai Murid, Dashboard Guru &amp; Admin (Database Google Drive)</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between lg:justify-end gap-2">
+                <!-- Navigasi Tab -->
+                <nav class="flex items-center gap-1 bg-slate-100 p-1 rounded-xl border border-slate-200">
+                    <button type="button" id="tab-btn-siswa" onclick="switchTab('siswa')" class="px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold bg-blue-600 text-white shadow-sm transition cursor-pointer">
+                        Portal Murid
+                    </button>
+                    <button type="button" id="tab-btn-guru" onclick="switchTab('guru')" class="px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 hover:bg-slate-100 transition cursor-pointer">
+                        Dashboard Guru
+                    </button>
+                    <button type="button" id="tab-btn-admin" onclick="switchTab('admin')" class="px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 hover:bg-slate-100 transition cursor-pointer">
+                        Dashboard Admin
+                    </button>
+                </nav>
+
+                <!-- Tombol Sinkronisasi Drive, Ekspor & Google Apps Script -->
+                <div class="flex flex-wrap items-center gap-2">
+                    <button type="button" onclick="openDriveConfigModal()" class="px-3 py-2 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-700 border border-blue-200 text-xs font-semibold transition cursor-pointer">
+                        Server Drive
+                    </button>
+                    <button type="button" onclick="syncFromDriveServer(true)" class="px-3 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold shadow-sm transition cursor-pointer">
+                        Sinkron Drive
+                    </button>
+                    <button type="button" onclick="exportAllCsv()" class="px-3 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold shadow-sm transition cursor-pointer">
+                        Ekspor CSV
+                    </button>
+                    <button type="button" onclick="openGasModal()" class="px-3 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold shadow-sm transition cursor-pointer">
+                        Kode Apps Script
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Konten Utama -->
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
+        <!-- TAB 1: PORTAL MURID -->
+        <section id="tab-panel-siswa" class="tab-panel space-y-6">
+            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6 space-y-4 no-print">
+                <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-3">
+                    <div>
+                        <p class="text-xs font-semibold uppercase tracking-wide text-blue-600">Akses Hasil Belajar</p>
+                        <h2 class="text-lg sm:text-xl font-bold text-slate-900">Cek Nilai &amp; Lembar Koreksi Murid</h2>
+                        <p class="text-xs sm:text-sm text-slate-500 mt-0.5">Masukkan NIS murid untuk melihat capaian per Elemen Kompetensi dan Semester.</p>
+                    </div>
+                    <div id="demoNisButtons" class="flex flex-wrap items-center gap-1.5"></div>
+                </div>
+
+                <form onsubmit="handleStudentSearch(event)" class="grid grid-cols-1 md:grid-cols-12 gap-3">
+                    <div class="md:col-span-5">
+                        <label class="block text-xs font-semibold text-slate-600 uppercase mb-1">Nomor Induk Murid (NIS)</label>
+                        <input type="text" id="studentNisInput" placeholder="Contoh: 10201" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm" />
+                    </div>
+                    <div class="md:col-span-3">
+                        <label class="block text-xs font-semibold text-slate-600 uppercase mb-1">Semester</label>
+                        <select id="studentFilterSemester" onchange="renderStudentPortal()" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 bg-white text-sm">
+                            <option value="">Semua Semester</option>
+                            <option value="Semester Gasal">Semester Gasal</option>
+                            <option value="Semester Genap">Semester Genap</option>
+                        </select>
+                    </div>
+                    <div class="md:col-span-2">
+                        <label class="block text-xs font-semibold text-slate-600 uppercase mb-1">Elemen</label>
+                        <select id="studentFilterElemen" onchange="renderStudentPortal()" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 bg-white text-sm">
+                            <option value="">Semua Elemen Kompetensi</option>
+                        </select>
+                    </div>
+                    <div class="md:col-span-2 flex items-end">
+                        <button type="submit" class="w-full py-2.5 px-4 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm shadow-sm transition cursor-pointer">
+                            Cari Nilai
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <div id="studentResultContainer" class="space-y-5"></div>
+        </section>
+
+        <!-- TAB 2: DASHBOARD GURU -->
+        <section id="tab-panel-guru" class="tab-panel hidden space-y-6">
+            <!-- Login Gate Guru -->
+            <div id="teacherLoginGate" class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 max-w-lg mx-auto">
+                <div class="text-center mb-5">
+                    <h2 class="text-lg font-bold text-slate-900">Login Dashboard Guru</h2>
+                    <p class="text-sm text-slate-500 mt-1">Pilih akun guru dan masukkan PIN akses (PIN demo default: <span class="font-semibold text-slate-700">1234</span>).</p>
+                </div>
+
+                <form onsubmit="handleTeacherLogin(event)" class="space-y-4">
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 uppercase tracking-wide mb-1.5">Akun Guru</label>
+                        <select id="teacherLoginSelect" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm"></select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 uppercase tracking-wide mb-1.5">PIN Guru</label>
+                        <input type="password" id="teacherPinInput" placeholder="Masukkan PIN (default: 1234)" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm" />
+                    </div>
+                    <button type="submit" class="w-full py-2.5 px-4 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm shadow-sm transition cursor-pointer">
+                        Masuk ke Dashboard Guru
+                    </button>
+                </form>
+                <p id="teacherLoginError" class="hidden mt-3 text-xs font-semibold text-rose-600 text-center"></p>
+            </div>
+
+            <!-- Workspace Guru -->
+            <div id="teacherWorkspace" class="hidden space-y-6">
+                <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+                    <div>
+                        <p class="text-xs font-semibold uppercase tracking-wide text-blue-600">Guru Aktif</p>
+                        <h2 id="activeTeacherName" class="text-lg font-bold text-slate-900">Nama Guru</h2>
+                        <p id="activeTeacherElemen" class="text-xs text-slate-500">Elemen Kompetensi</p>
+                    </div>
+                    <button type="button" onclick="logoutTeacher()" class="px-4 py-2 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-50 text-xs font-semibold cursor-pointer self-start sm:self-auto">
+                        Keluar Guru
+                    </button>
+                </div>
+
+                <!-- Form Input / Edit Nilai -->
+                <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6 space-y-5">
+                    <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
+                        <div>
+                            <h3 id="gradeFormTitle" class="text-base font-bold text-slate-900">Input Data Nilai Murid</h3>
+                            <p class="text-xs text-slate-500">Rata-rata dihitung otomatis sesuai tingkat kelas (Kelas X atau XI &amp; XII) dan semester.</p>
+                        </div>
+                        <div class="px-3.5 py-1.5 rounded-xl bg-blue-50 border border-blue-100 text-xs font-semibold text-blue-800">
+                            Estimasi Rata-Rata: <span id="gradeAvgPreview" class="font-bold text-sm">-</span>
+                        </div>
+                    </div>
+
+                    <form onsubmit="handleSaveGrade(event)" oninput="computeFormLiveAverage()" class="space-y-4">
+                        <input type="hidden" id="editGradeId" />
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                            <div>
+                                <label class="block text-[11px] font-semibold text-slate-600 uppercase mb-1">Pilih Murid (Master)</label>
+                                <select id="gradeMuridSelect" onchange="onGradeStudentSelectChange()" class="w-full px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm"></select>
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-semibold text-slate-600 uppercase mb-1">NIS Murid *</label>
+                                <input type="text" id="gradeNis" required placeholder="10201" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-semibold text-slate-600 uppercase mb-1">Kelas *</label>
+                                <input type="text" id="gradeKelas" required placeholder="X-IPA-1 / XI-IPA-1" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-semibold text-slate-600 uppercase mb-1">Semester *</label>
+                                <select id="gradeSemester" onchange="computeFormLiveAverage()" class="w-full px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm">
+                                    <option value="Semester Gasal">Semester Gasal</option>
+                                    <option value="Semester Genap">Semester Genap</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 lg:grid-cols-3 gap-3">
+                            <div class="lg:col-span-2">
+                                <label class="block text-[11px] font-semibold text-slate-600 uppercase mb-1">Elemen Kompetensi *</label>
+                                <input type="text" id="gradeElemen" required placeholder="Contoh: Algoritma & Pemrograman" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-semibold text-slate-600 uppercase mb-1">Link Berkas Google Drive</label>
+                                <input type="url" id="gradeLinkDrive" placeholder="https://drive.google.com/..." class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-2.5 bg-slate-50 p-3.5 rounded-xl border border-slate-200">
+                            <div>
+                                <label class="block text-[11px] font-semibold text-slate-600 uppercase mb-1">NH1</label>
+                                <input type="number" step="0.01" min="0" max="100" id="gradeNh1" placeholder="0-100" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 bg-white text-sm" />
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-semibold text-slate-600 uppercase mb-1">NH2</label>
+                                <input type="number" step="0.01" min="0" max="100" id="gradeNh2" placeholder="0-100" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 bg-white text-sm" />
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-semibold text-slate-600 uppercase mb-1">NH3</label>
+                                <input type="number" step="0.01" min="0" max="100" id="gradeNh3" placeholder="0-100" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 bg-white text-sm" />
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-semibold text-slate-600 uppercase mb-1">ATSgs</label>
+                                <input type="number" step="0.01" min="0" max="100" id="gradeAtsgs" placeholder="0-100" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 bg-white text-sm" />
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-semibold text-slate-600 uppercase mb-1">ATSgn</label>
+                                <input type="number" step="0.01" min="0" max="100" id="gradeAtsgn" placeholder="0-100" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 bg-white text-sm" />
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-semibold text-slate-600 uppercase mb-1">ASAS</label>
+                                <input type="number" step="0.01" min="0" max="100" id="gradeAsas" placeholder="0-100" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 bg-white text-sm" />
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-semibold text-slate-600 uppercase mb-1">Mapil</label>
+                                <input type="number" step="0.01" min="0" max="100" id="gradeMapil" placeholder="0-100" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 bg-white text-sm" />
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-semibold text-slate-600 uppercase mb-1">KIK</label>
+                                <input type="number" step="0.01" min="0" max="100" id="gradeKik" placeholder="0-100" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 bg-white text-sm" />
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-[11px] font-semibold text-slate-600 uppercase mb-1">Catatan Guru</label>
+                            <input type="text" id="gradeCatatan" placeholder="Catatan umpan balik hasil belajar murid..." class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
+                        </div>
+
+                        <div class="flex flex-wrap items-center gap-2">
+                            <button type="submit" class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs sm:text-sm font-semibold shadow-sm transition cursor-pointer">
+                                Simpan Nilai
+                            </button>
+                            <button type="button" id="cancelEditGradeBtn" onclick="resetGradeForm()" class="hidden px-4 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-700 text-xs sm:text-sm font-semibold cursor-pointer">
+                                Batal Edit
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Tabel Manajemen Nilai -->
+                <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6 space-y-4">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+                        <div>
+                            <h3 class="text-base font-bold text-slate-900">Daftar Nilai Tersimpan (Sheet_Nilai)</h3>
+                            <p class="text-xs text-slate-500">Filter berdasarkan nama/NIS/elemen, kelas, atau semester.</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <input type="text" id="teacherSearchInput" oninput="renderTeacherGradesTable()" placeholder="Cari nama, NIS, elemen..." class="px-3 py-2 rounded-xl border border-slate-300 text-xs w-full sm:w-48" />
+                            <select id="teacherFilterKelas" onchange="renderTeacherGradesTable()" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-xs font-medium">
+                                <option value="">Semua Kelas</option>
+                            </select>
+                            <select id="teacherFilterSemester" onchange="renderTeacherGradesTable()" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-xs font-medium">
+                                <option value="">Semua Semester</option>
+                                <option value="Semester Gasal">Semester Gasal</option>
+                                <option value="Semester Genap">Semester Genap</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse text-sm">
+                            <thead>
+                                <tr class="border-b border-slate-200 bg-slate-50 text-slate-600 text-xs uppercase">
+                                    <th class="py-3 px-3">Murid</th>
+                                    <th class="py-3 px-3">Semester</th>
+                                    <th class="py-3 px-3">Elemen Kompetensi</th>
+                                    <th class="py-3 px-3">Komponen Nilai</th>
+                                    <th class="py-3 px-3">Rata-Rata</th>
+                                    <th class="py-3 px-3">Aksi</th>
+                                </tr>
+                            </thead>
+                            <tbody id="teacherGradesTableBody" class="divide-y divide-slate-100"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 3: DASHBOARD ADMIN -->
+        <section id="tab-panel-admin" class="tab-panel hidden space-y-6">
+            <!-- Login Gate Admin -->
+            <div id="adminLoginGate" class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 max-w-lg mx-auto">
+                <div class="text-center mb-5">
+                    <h2 class="text-lg font-bold text-slate-900">Login Dashboard Admin</h2>
+                    <p class="text-sm text-slate-500 mt-1">Kelola master data Murid dan Guru yang tersinkronisasi ke seluruh portal.</p>
+                </div>
+
+                <form onsubmit="handleAdminLogin(event)" class="space-y-4">
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 uppercase tracking-wide mb-1.5">PIN Admin</label>
+                        <input type="password" id="adminPinInput" placeholder="Masukkan PIN admin (default: admin123)" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm" />
+                    </div>
+                    <button type="submit" class="w-full py-2.5 px-4 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm shadow-sm transition cursor-pointer">
+                        Masuk ke Dashboard Admin
+                    </button>
+                </form>
+                <p id="adminLoginError" class="hidden mt-3 text-xs font-semibold text-rose-600 text-center"></p>
+            </div>
+
+            <!-- Konten Utama Admin -->
+            <div id="adminWorkspace" class="hidden space-y-6">
+                <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+                    <div>
+                        <p class="text-xs font-semibold uppercase tracking-wide text-blue-600">Administrator Sekolah</p>
+                        <h2 class="text-lg font-bold text-slate-900">Pusat Pengelolaan Data Master &amp; Nilai</h2>
+                    </div>
+                    <button type="button" onclick="logoutAdmin()" class="px-4 py-2 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-50 text-xs font-semibold cursor-pointer self-start sm:self-auto">
+                        Keluar Admin
+                    </button>
+                </div>
+
+                <!-- 4 Kartu KPI Ringkas -->
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4">
+                        <p class="text-xs font-semibold text-slate-500 uppercase">Total Murid</p>
+                        <p id="kpiTotalMurid" class="text-2xl font-bold text-slate-900 mt-1">0</p>
+                    </div>
+                    <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4">
+                        <p class="text-xs font-semibold text-slate-500 uppercase">Total Guru</p>
+                        <p id="kpiTotalGuru" class="text-2xl font-bold text-slate-900 mt-1">0</p>
+                    </div>
+                    <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4">
+                        <p class="text-xs font-semibold text-slate-500 uppercase">Total Record Nilai</p>
+                        <p id="kpiTotalNilai" class="text-2xl font-bold text-slate-900 mt-1">0</p>
+                    </div>
+                    <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4">
+                        <p class="text-xs font-semibold text-slate-500 uppercase">Rata-Rata Sekolah</p>
+                        <p id="kpiRataSekolah" class="text-2xl font-bold text-blue-600 mt-1">-</p>
+                    </div>
+                </div>
+
+                <!-- Panel Manajemen Murid -->
+                <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6 space-y-5">
+                    <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+                        <div>
+                            <h3 class="text-base font-bold text-slate-900">Manajemen Data Murid (Sheet_Murid)</h3>
+                            <p class="text-xs text-slate-500">Tambah, ubah, atau hapus master data murid beserta wali kelas.</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <select id="adminMuridClassFilter" onchange="renderAdminMuridTable()" class="px-3 py-2 rounded-xl border border-slate-300 text-xs font-medium bg-white">
+                                <option value="">Semua Kelas</option>
+                            </select>
+                            <label class="px-3 py-2 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs font-semibold cursor-pointer border border-blue-200 transition">
+                                Impor Murid CSV
+                                <input type="file" id="importMuridCsvInput" accept=".csv,text/csv" onchange="handleImportMuridCsv(event)" class="hidden" />
+                            </label>
+                            <button type="button" onclick="exportMuridCsv()" class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold cursor-pointer">
+                                Ekspor Murid CSV
+                            </button>
+                        </div>
+                    </div>
+
+                    <form onsubmit="handleSaveMurid(event)" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
+                        <input type="hidden" id="editMuridOriginalNis" />
+                        <div>
+                            <label class="block text-[11px] font-semibold text-slate-600 uppercase mb-1">NIS *</label>
+                            <input type="text" id="muridNisInput" required placeholder="10205" class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-sm" />
+                        </div>
+                        <div>
+                            <label class="block text-[11px] font-semibold text-slate-600 uppercase mb-1">Nama Murid *</label>
+                            <input type="text" id="muridNamaInput" required placeholder="Nama lengkap murid" class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-sm" />
+                        </div>
+                        <div>
+                            <label class="block text-[11px] font-semibold text-slate-600 uppercase mb-1">Kelas *</label>
+                            <input type="text" id="muridKelasInput" required placeholder="X-IPA-1 / XI-IPA-1" class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-sm" />
+                        </div>
+                        <div>
+                            <label class="block text-[11px] font-semibold text-slate-600 uppercase mb-1">Wali Kelas</label>
+                            <input type="text" id="muridWaliInput" placeholder="Nama wali kelas" class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-sm" />
+                        </div>
+                        <div class="flex items-end gap-2">
+                            <button type="submit" id="saveMuridBtn" class="flex-1 py-2 px-3 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold cursor-pointer">
+                                Simpan Murid
+                            </button>
+                            <button type="button" id="cancelEditMuridBtn" onclick="resetMuridForm()" class="hidden py-2 px-3 rounded-lg border border-slate-300 bg-white text-slate-700 text-xs font-semibold cursor-pointer">
+                                Batal
+                            </button>
+                        </div>
+                    </form>
+
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse text-sm">
+                            <thead>
+                                <tr class="border-b border-slate-200 bg-slate-50 text-slate-600 text-xs uppercase">
+                                    <th class="py-2.5 px-3">NIS</th>
+                                    <th class="py-2.5 px-3">Nama Murid</th>
+                                    <th class="py-2.5 px-3">Kelas</th>
+                                    <th class="py-2.5 px-3">Wali Kelas</th>
+                                    <th class="py-2.5 px-3">Aksi</th>
+                                </tr>
+                            </thead>
+                            <tbody id="adminMuridTableBody" class="divide-y divide-slate-100"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Panel Manajemen Guru -->
+                <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6 space-y-5">
+                    <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+                        <div>
+                            <h3 class="text-base font-bold text-slate-900">Manajemen Data Guru (Sheet_Guru)</h3>
+                            <p class="text-xs text-slate-500">Kelola akun guru, elemen kompetensi utama, serta PIN akses dashboard guru.</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <label class="px-3 py-2 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs font-semibold cursor-pointer border border-blue-200 transition">
+                                Impor Guru CSV
+                                <input type="file" id="importGuruCsvInput" accept=".csv,text/csv" onchange="handleImportGuruCsv(event)" class="hidden" />
+                            </label>
+                            <button type="button" onclick="exportGuruCsv()" class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold cursor-pointer">
+                                Ekspor Guru CSV
+                            </button>
+                        </div>
+                    </div>
+
+                    <form onsubmit="handleSaveGuru(event)" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
+                        <input type="hidden" id="editGuruOriginalId" />
+                        <div>
+                            <label class="block text-[11px] font-semibold text-slate-600 uppercase mb-1">NIP / Kode *</label>
+                            <input type="text" id="guruNipInput" required placeholder="G-003" class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-sm" />
+                        </div>
+                        <div>
+                            <label class="block text-[11px] font-semibold text-slate-600 uppercase mb-1">Nama Guru *</label>
+                            <input type="text" id="guruNamaInput" required placeholder="Nama guru" class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-sm" />
+                        </div>
+                        <div class="lg:col-span-2">
+                            <label class="block text-[11px] font-semibold text-slate-600 uppercase mb-1">Elemen Kompetensi *</label>
+                            <input type="text" id="guruElemenInput" required placeholder="Contoh: Pemrograman Web & Basis Data" class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-sm" />
+                        </div>
+                        <div>
+                            <label class="block text-[11px] font-semibold text-slate-600 uppercase mb-1">PIN Login *</label>
+                            <input type="text" id="guruPinInput" required placeholder="1234" class="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-sm" />
+                        </div>
+                        <div class="flex items-end gap-2">
+                            <button type="submit" id="saveGuruBtn" class="flex-1 py-2 px-3 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold cursor-pointer">
+                                Simpan Guru
+                            </button>
+                            <button type="button" id="cancelEditGuruBtn" onclick="resetGuruForm()" class="hidden py-2 px-3 rounded-lg border border-slate-300 bg-white text-slate-700 text-xs font-semibold cursor-pointer">
+                                Batal
+                            </button>
+                        </div>
+                    </form>
+
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse text-sm">
+                            <thead>
+                                <tr class="border-b border-slate-200 bg-slate-50 text-slate-600 text-xs uppercase">
+                                    <th class="py-2.5 px-3">NIP / Kode</th>
+                                    <th class="py-2.5 px-3">Nama Guru</th>
+                                    <th class="py-2.5 px-3">Elemen Kompetensi</th>
+                                    <th class="py-2.5 px-3">PIN</th>
+                                    <th class="py-2.5 px-3">Aksi</th>
+                                </tr>
+                            </thead>
+                            <tbody id="adminGuruTableBody" class="divide-y divide-slate-100"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Toast Notifikasi -->
+    <div id="toastBox" class="fixed bottom-5 right-5 z-50 hidden max-w-sm bg-slate-900 text-white text-sm font-medium px-4 py-3 rounded-xl shadow-lg border border-slate-700"></div>
+
+    <!-- Modal Konfigurasi Koneksi Server Google Drive -->
+    <div id="driveConfigModal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-xl max-w-xl w-full p-5 sm:p-6 space-y-4">
+            <div class="flex items-start justify-between gap-3 border-b border-slate-100 pb-3">
+                <div>
+                    <p class="text-xs font-semibold uppercase tracking-wide text-blue-600">Koneksi Server Google Drive</p>
+                    <h3 class="text-base font-bold text-slate-900 mt-0.5">Pengaturan Endpoint Google Apps Script</h3>
+                </div>
+                <button type="button" onclick="closeDriveConfigModal()" class="px-2.5 py-1 rounded-lg text-slate-500 hover:bg-slate-100 text-sm font-bold cursor-pointer">
+                    ✕
+                </button>
+            </div>
+
+            <form onsubmit="handleSaveDriveConfig(event)" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-semibold text-slate-700 uppercase mb-1">URL Web App Google Apps Script *</label>
+                    <input type="url" id="driveWebAppUrlInput" placeholder="https://script.google.com/macros/s/AKfycb.../exec" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm" />
+                    <p class="text-[11px] text-slate-500 mt-1">Deploy Apps Script sebagai Web App dengan akses <span class="font-semibold">Anyone</span> lalu tempel URL `/exec` di atas.</p>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-semibold text-slate-700 uppercase mb-1">ID Folder Google Drive (Opsional)</label>
+                    <input type="text" id="driveFolderIdInput" placeholder="Contoh: 1AbCdEfGhIjKlMnOpQrStUvWxYz" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm" />
+                </div>
+
+                <label class="flex items-center gap-2.5 text-xs font-medium text-slate-700 cursor-pointer">
+                    <input type="checkbox" id="driveAutoSyncCheckbox" class="rounded border-slate-300 text-blue-600 focus:ring-blue-500" />
+                    <span>Sinkronkan otomatis saat memuat aplikasi &amp; setiap kali data disimpan</span>
+                </label>
+
+                <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-100">
+                    <button type="button" onclick="testDriveConnection()" class="px-4 py-2 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-50 text-xs font-semibold cursor-pointer">
+                        Tes Koneksi Drive
+                    </button>
+                    <div class="flex gap-2">
+                        <button type="button" onclick="closeDriveConfigModal()" class="px-4 py-2 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-50 text-xs font-semibold cursor-pointer">
+                            Batal
+                        </button>
+                        <button type="submit" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold cursor-pointer">
+                            Simpan &amp; Sinkronkan
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal Pratinjau Berkas Google Drive -->
+    <div id="drivePreviewModal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-xl max-w-xl w-full p-5 sm:p-6 space-y-4">
+            <div class="flex items-start justify-between gap-3 border-b border-slate-100 pb-3">
+                <div>
+                    <p class="text-xs font-semibold uppercase tracking-wide text-blue-600">Pratinjau Berkas Google Drive</p>
+                    <h3 id="driveModalTitle" class="text-base font-bold text-slate-900 mt-0.5">Lembar Koreksi Murid</h3>
+                </div>
+                <button type="button" onclick="closeDriveModal()" class="px-2.5 py-1 rounded-lg text-slate-500 hover:bg-slate-100 text-sm font-bold cursor-pointer">
+                    ✕
+                </button>
+            </div>
+            <div id="driveModalBody" class="space-y-3 text-sm text-slate-600"></div>
+            <div class="flex flex-wrap justify-end gap-2 pt-2 border-t border-slate-100">
+                <a id="driveModalExternalLink" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold">
+                    Buka di Google Drive
+                </a>
+                <button type="button" onclick="closeDriveModal()" class="px-4 py-2 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-50 text-xs font-semibold cursor-pointer">
+                    Tutup
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Kode Google Apps Script -->
+    <div id="gasModal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-xl max-w-3xl w-full p-5 sm:p-6 space-y-4 max-h-[90vh] flex flex-col">
+            <div class="flex items-start justify-between gap-3 border-b border-slate-100 pb-3">
+                <div>
+                    <p class="text-xs font-semibold uppercase tracking-wide text-blue-600">Integrasi Google Sheets &amp; Apps Script</p>
+                    <h3 class="text-base font-bold text-slate-900 mt-0.5">Kode Siap Pakai untuk Google Drive</h3>
+                </div>
+                <button type="button" onclick="closeGasModal()" class="px-2.5 py-1 rounded-lg text-slate-500 hover:bg-slate-100 text-sm font-bold cursor-pointer">
+                    ✕
+                </button>
+            </div>
+
+            <div class="flex items-center justify-between gap-2 flex-wrap">
+                <div class="flex gap-2">
+                    <button type="button" id="gasTabCodeGs" onclick="switchGasTab('code')" class="px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-blue-600 text-white cursor-pointer">
+                        Code.gs
+                    </button>
+                    <button type="button" id="gasTabIndexHtml" onclick="switchGasTab('html')" class="px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">
+                        Index.html
+                    </button>
+                </div>
+                <button type="button" onclick="copyGasCode()" class="px-3.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold cursor-pointer">
+                    Salin Kode
+                </button>
+            </div>
+
+            <textarea id="gasCodeTextarea" readonly class="w-full flex-1 min-h-[260px] p-3.5 rounded-xl bg-slate-900 text-emerald-300 font-mono text-xs leading-relaxed border border-slate-700 focus:outline-none"></textarea>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            function escapeHtml(value) {
+                return String(value === undefined || value === null ? '' : value)
+                    .replace(/&/g, '&amp;')
+                    .replace(/</g, '&lt;')
+                    .replace(/>/g, '&gt;')
+                    .replace(/"/g, '&quot;')
+                    .replace(/'/g, '&#39;');
+            }
+
+            let toastTimer = null;
+            function showToast(message) {
+                const box = document.getElementById('toastBox');
+                if (!box) return;
+                box.textContent = String(message || '');
+                box.classList.remove('hidden');
+                if (toastTimer) clearTimeout(toastTimer);
+                toastTimer = setTimeout(() => {
+                    box.classList.add('hidden');
+                }, 3200);
+            }
+
+            function parseScoreValue(raw) {
+                if (raw === undefined || raw === null) return null;
+                const str = String(raw).trim();
+                if (str === '') return null;
+                const num = Number(str);
+                if (!Number.isFinite(num) || num < 0 || num > 100) return null;
+                return num;
+            }
+
+            function formatScoreCell(raw) {
+                const parsed = parseScoreValue(raw);
+                return parsed === null ? '-' : String(parsed);
+            }
+
+            function getScoreLabel(key) {
+                const labels = {
+                    nh1: 'NH1',
+                    nh2: 'NH2',
+                    nh3: 'NH3',
+                    atsgs: 'ATSgs',
+                    atsgn: 'ATSgn',
+                    asas: 'ASAS',
+                    mapil: 'Mapil',
+                    kik: 'KIK'
+                };
+                return labels[key] || String(key).toUpperCase();
+            }
+
+            function isKelasX(kelas) {
+                const upper = String(kelas || '').trim().toUpperCase();
+                return /^X(\b|[-_\s]|$)/.test(upper) || /^10(\b|[-_\s]|$)/.test(upper);
+            }
+
+            function getActiveScoreKeys(kelas, semester) {
+                const isGenap = String(semester || '').toLowerCase().includes('genap');
+                const atsKey = isGenap ? 'atsgn' : 'atsgs';
+                if (isKelasX(kelas)) {
+                    return ['nh1', 'nh2', 'nh3', atsKey, 'asas'];
+                }
+                return ['nh1', 'nh2', 'nh3', 'mapil', 'kik', atsKey, 'asas'];
+            }
+
+            function computeAverageFromRecord(record, kelasOverride, semesterOverride) {
+                if (!record || typeof record !== 'object') return null;
+                const kelas = kelasOverride !== undefined ? kelasOverride : record.kelas;
+                const semester = semesterOverride !== undefined ? semesterOverride : record.semester;
+                const activeKeys = getActiveScoreKeys(kelas, semester);
+                const values = activeKeys
+                    .map((key) => parseScoreValue(record[key]))
+                    .filter((v) => v !== null);
+                if (values.length === 0) return null;
+                return values.reduce((acc, cur) => acc + cur, 0) / values.length;
+            }
+
+            function computeAverage(record) {
+                return computeAverageFromRecord(record);
+            }
+
+            function computeFormLiveAverage() {
+                const previewEl = document.getElementById('gradeAvgPreview');
+                if (!previewEl) return;
+
+                const kelas = document.getElementById('gradeKelas')?.value || '';
+                const semester = document.getElementById('gradeSemester')?.value || 'Semester Gasal';
+
+                const draftRecord = {
+                    kelas: kelas,
+                    semester: semester,
+                    nh1: document.getElementById('gradeNh1')?.value ?? '',
+                    nh2: document.getElementById('gradeNh2')?.value ?? '',
+                    nh3: document.getElementById('gradeNh3')?.value ?? '',
+                    atsgs: document.getElementById('gradeAtsgs')?.value ?? '',
+                    atsgn: document.getElementById('gradeAtsgn')?.value ?? '',
+                    asas: document.getElementById('gradeAsas')?.value ?? '',
+                    mapil: document.getElementById('gradeMapil')?.value ?? '',
+                    kik: document.getElementById('gradeKik')?.value ?? ''
+                };
+
+                const avg = computeAverageFromRecord(draftRecord, kelas, semester);
+                previewEl.textContent = avg === null ? '-' : avg.toFixed(2);
+            }
+
+            const STORAGE_KEYS = {
+                murid: 'edudrive_portal_murid_v3',
+                guru: 'edudrive_portal_guru_v4',
+                nilai: 'edudrive_portal_nilai_v2',
+                driveConfig: 'edudrive_portal_drive_config_v1'
+            };
+
+            const DEFAULT_DRIVE_CONFIG = {
+                webAppUrl: '',
+                folderId: '',
+                autoSync: true,
+                lastSyncAt: ''
+            };
+
+            const SEED_MURID = [
+                { nis: '22041', nama: 'ADELIA PUTRI GHASSANI', kelas: 'X TE A', waliKelas: 'Salamudin, S.Pd.I' },
+                { nis: '22042', nama: 'ADINDA KHOIRUNNISA', kelas: 'X TE A', waliKelas: 'Salamudin, S.Pd.I' },
+                { nis: '22043', nama: 'ANTI AULIA ABDILAH', kelas: 'X TE A', waliKelas: 'Salamudin, S.Pd.I' },
+                { nis: '22044', nama: 'ARSYADT DWI HALIM', kelas: 'X TE A', waliKelas: 'Salamudin, S.Pd.I' },
+                { nis: '22045', nama: 'AWALUDIN IRFAN NUHA', kelas: 'X TE A', waliKelas: 'Salamudin, S.Pd.I' },
+                { nis: '22046', nama: 'AZKA ZIDNAL HUDA', kelas: 'X TE A', waliKelas: 'Salamudin, S.Pd.I' },
+                { nis: '22047', nama: 'DANENDRA NAUFAL', kelas: 'X TE A', waliKelas: 'Salamudin, S.Pd.I' },
+                { nis: '22048', nama: 'FATHUL MUJIB', kelas: 'X TE A', waliKelas: 'Salamudin, S.Pd.I' },
+                { nis: '22049', nama: 'FAWAZ KAFFA IBNU MALIKA', kelas: 'X TE A', waliKelas: 'Salamudin, S.Pd.I' },
+                { nis: '22050', nama: 'FAZLI MAHFIDUL IKHSAN', kelas: 'X TE A', waliKelas: 'Salamudin, S.Pd.I' },
+                { nis: '22051', nama: 'FIKRI AR ROSYID HASANIZZAKI', kelas: 'X TE A', waliKelas: 'Salamudin, S.Pd.I' },
+                { nis: '22052', nama: 'HADIKUL ANWAR', kelas: 'X TE A', waliKelas: 'Salamudin, S.Pd.I' },
+                { nis: '22053', nama: 'HAIDAR AZIZAN', kelas: 'X TE A', waliKelas: 'Salamudin, S.Pd.I' },
+                { nis: '22054', nama: 'ISMAIL MAHSU SAROF', kelas: 'X TE A', waliKelas: 'Salamudin, S.Pd.I' },
+                { nis: '22055', nama: 'KURNIA ZULFA HASANAH', kelas: 'X TE A', waliKelas: 'Salamudin, S.Pd.I' },
+                { nis: '22056', nama: 'MARIO IZAKI', kelas: 'X TE A', waliKelas: 'Salamudin, S.Pd.I' },
+                { nis: '22057', nama: 'MUHAMAD ZEN ZANAHAR', kelas: 'X TE A', waliKelas: 'Salamudin, S.Pd.I' },
+                { nis: '22058', nama: 'MUHAMMAD ALFIN GHIFARI', kelas: 'X TE A', waliKelas: 'Salamudin, S.Pd.I' },
+                { nis: '22059', nama: 'MUHAMMAD YUSRIEL SINATRIA', kelas: 'X TE A', waliKelas: 'Salamudin, S.Pd.I' },
+                { nis: '22060', nama: 'NASYWA ATHAYA ZAHRAN', kelas: 'X TE A', waliKelas: 'Salamudin, S.Pd.I' },
+                { nis: '22061', nama: 'RATU CAHYANI MAULIDA', kelas: 'X TE A', waliKelas: 'Salamudin, S.Pd.I' },
+                { nis: '22062', nama: 'REFANDRA ARDIANSYAH', kelas: 'X TE A', waliKelas: 'Salamudin, S.Pd.I' },
+                { nis: '22063', nama: 'RESNU ADI NURROHMAN', kelas: 'X TE A', waliKelas: 'Salamudin, S.Pd.I' },
+                { nis: '22064', nama: 'REZKI HAMDAL SAPUTRA', kelas: 'X TE A', waliKelas: 'Salamudin, S.Pd.I' },
+                { nis: '22065', nama: 'RIZKA MAULIDA SHOUCHA', kelas: 'X TE A', waliKelas: 'Salamudin, S.Pd.I' },
+                { nis: '22066', nama: 'RIZKY SUBARKAH', kelas: 'X TE A', waliKelas: 'Salamudin, S.Pd.I' },
+                { nis: '22067', nama: 'SIDIQ AKBARUDIN', kelas: 'X TE A', waliKelas: 'Salamudin, S.Pd.I' },
+                { nis: '22068', nama: 'SYELI SUCIYATI', kelas: 'X TE A', waliKelas: 'Salamudin, S.Pd.I' },
+                { nis: '22069', nama: 'TAZKIYATUL MARWAH', kelas: 'X TE A', waliKelas: 'Salamudin, S.Pd.I' },
+                { nis: '22070', nama: 'TIARA OKTAFIANI NURFAJARIYAH', kelas: 'X TE A', waliKelas: 'Salamudin, S.Pd.I' },
+                { nis: '22071', nama: 'TUBAGUS FAUZAN ADIB', kelas: 'X TE A', waliKelas: 'Salamudin, S.Pd.I' },
+                { nis: '22072', nama: 'ULFA DWI ANGGRAENI', kelas: 'X TE A', waliKelas: 'Salamudin, S.Pd.I' },
+                { nis: '22073', nama: 'ABYAN SYACH AL HAFIZH', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22074', nama: 'ACHMAD NUR SHOLIH', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22075', nama: 'AGUS HILMY MUTASHIM', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22076', nama: 'AHMAD TIRTA BAYUAJI', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22077', nama: 'AISYAH KOMALASARI', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22078', nama: 'ALIF FAIZ SETIAWAN', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22079', nama: 'AMARULLOH SAID HILMY', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22080', nama: 'AMRUL FAIZUN', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22081', nama: 'ANDRA ADE SAPUTRA', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22082', nama: 'ANDREAS REVA SAPUTRA', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22083', nama: 'ATHIYA SYAFA MAULIDA', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22084', nama: 'DEFA PRATAMA PUTRA', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22085', nama: 'DEWI ARYATI PUTRI', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22086', nama: 'DIMAS RAFAEL MARFIANSYAH', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22087', nama: 'DWI NOVENDRA', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22088', nama: 'FADILLAH AKBAR', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22089', nama: 'FATIH RIZKIA PUTRA', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22090', nama: 'HILDA AULIA HASNA', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22091', nama: 'HIZKIA SATRIADI AL GHIFARY', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22092', nama: 'IRFAN YASIR', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22093', nama: 'IRWAN ADI NUGRAHA', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22094', nama: 'ISMAIL NURHIDAYAT', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22095', nama: 'KHOLIFATUL HAFIZAH', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22096', nama: 'KHUSNUN WAFAUL KARIMAH', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22097', nama: 'M AZFA HARITSAH', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22098', nama: 'MAFIQ NUR HANAFI', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22099', nama: 'MARSYANDA ZAZKIA ANASTASYA', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22100', nama: 'MUHAMAD ARZAKY RAVAIZ', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22101', nama: 'MUHAMAD FACHTUR ROCHMAN', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22102', nama: 'MUHAMAD ILHAM FUADI', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22103', nama: 'NIILA SYARFA', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22104', nama: 'NUGROHO TRI SAPUTRA', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22105', nama: 'RIDHO AJI PRIYANTO', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22106', nama: 'RIZQIA CAHYANI', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22107', nama: 'SITI NUR AISAH', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22108', nama: 'SOFI WARAS SAFITRI', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22109', nama: 'SYIFA NUR APRILIA', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22110', nama: 'TSABIT AL BANANI', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22111', nama: 'ULUM KHOERUL AZAM', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22112', nama: 'WILDAN NUR ROFIK', kelas: 'X TE B', waliKelas: 'Ismanto, S.T' },
+                { nis: '22113', nama: 'ABDULLOH IBNU SALAM', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22114', nama: 'ADIKA FADLIRIZAL', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22115', nama: 'AHMAD BAIHAKI FAUZAN', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22116', nama: 'AHMAD FAHRUL ANAM', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22117', nama: 'AHMAD RIFA\'I HAYATTULLOH', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22118', nama: 'AKBAR KASWA', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22119', nama: 'AKHMAD FAHRIYAN', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22120', nama: 'ALFAN KHAIKAL', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22121', nama: 'ARDIAN YUSUF PERDANA', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22122', nama: 'ATIKAH DWI CAHYANI', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22123', nama: 'AZHAR JULIAWAN', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22124', nama: 'DEVIKA PUTRA ANUGRAH', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22125', nama: 'DIMAS AGUNG SAPUTRA', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22126', nama: 'IHYA IBRAHIM ARRUKHAILI', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22127', nama: 'INDRI YUNITA SARI', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22128', nama: 'JIBRIN WILDAN MUJAHID', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22129', nama: 'KHAERUL AZZAM', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22130', nama: 'LINTANG GANIYATI BAROKAH', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22131', nama: 'MUHAMAD FAHRI HIDAYAT', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22132', nama: 'MUHAMAD WILDAN AHNAF', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22133', nama: 'MUHAMMAD DARREL ARYASATYA', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22134', nama: 'MUHAMMAD FAHIM ALHAYTAMI', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22135', nama: 'MUHAMMAD FAHRI MUBAROK', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22136', nama: 'MUHAMMAD FAKIH', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22137', nama: 'MUHAMMAD RAFI MAHARDIKA', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22138', nama: 'NADHIVA RAMADHANY', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22139', nama: 'NAFI\'ATUR ROSIDAH', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22140', nama: 'NUR WIJAYA', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22141', nama: 'NURUL HIDAYAT', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22142', nama: 'REZA DWI SAPUTRA', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22143', nama: 'REZY ROVI\'UL AWAL', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22144', nama: 'RISKA BAYUWATI', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22145', nama: 'RISKA NGAZIZATUL FATMA', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22146', nama: 'S\'ABILUL INSAN', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22147', nama: 'SITI NESYA APRIYANA', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22148', nama: 'SYAFRINA NUR FADILLA', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22149', nama: 'SYAHDAN ALI CAHYA', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '22150', nama: 'VABI HARJA WAHYU PRATAMA', kelas: 'X TE C', waliKelas: 'Siti Thoifah, S.Pd.I' },
+                { nis: '21212', nama: 'AFDA AULIA RAHMADANI', kelas: 'XI TAV', waliKelas: 'Ahmad Rubangi, S.T' },
+                { nis: '21213', nama: 'AHMAD FADIL AFRIANSYAH', kelas: 'XI TAV', waliKelas: 'Ahmad Rubangi, S.T' },
+                { nis: '21214', nama: 'AHMAD RIZKI MUBAROK', kelas: 'XI TAV', waliKelas: 'Ahmad Rubangi, S.T' },
+                { nis: '21215', nama: 'AHMAD ZIKRI RIDHO', kelas: 'XI TAV', waliKelas: 'Ahmad Rubangi, S.T' },
+                { nis: '21216', nama: 'AJIE ZAINUL MUTTAQIN', kelas: 'XI TAV', waliKelas: 'Ahmad Rubangi, S.T' },
+                { nis: '21217', nama: 'ALI SIROJULMUNIR', kelas: 'XI TAV', waliKelas: 'Ahmad Rubangi, S.T' },
+                { nis: '21218', nama: 'A\'MAL KHAFIDAL KHASAN', kelas: 'XI TAV', waliKelas: 'Ahmad Rubangi, S.T' },
+                { nis: '21219', nama: 'ARJU ALVA ROCHMATIN', kelas: 'XI TAV', waliKelas: 'Ahmad Rubangi, S.T' },
+                { nis: '21220', nama: 'ASYIFAH AFRIANI', kelas: 'XI TAV', waliKelas: 'Ahmad Rubangi, S.T' },
+                { nis: '21221', nama: 'ATTIKA FAHMA SANI', kelas: 'XI TAV', waliKelas: 'Ahmad Rubangi, S.T' },
+                { nis: '21222', nama: 'DEFA ADIYANSYAH', kelas: 'XI TAV', waliKelas: 'Ahmad Rubangi, S.T' },
+                { nis: '21223', nama: 'DEVRIAN GIBRAN', kelas: 'XI TAV', waliKelas: 'Ahmad Rubangi, S.T' },
+                { nis: '21224', nama: 'DINI MASLAKHATUL UMAMI', kelas: 'XI TAV', waliKelas: 'Ahmad Rubangi, S.T' },
+                { nis: '21225', nama: 'FAHRUR ROZI', kelas: 'XI TAV', waliKelas: 'Ahmad Rubangi, S.T' },
+                { nis: '21226', nama: 'FAISHAL FATHIIN AL MUBAARAK', kelas: 'XI TAV', waliKelas: 'Ahmad Rubangi, S.T' },
+                { nis: '21227', nama: 'FAZA NAILA RAHMA', kelas: 'XI TAV', waliKelas: 'Ahmad Rubangi, S.T' },
+                { nis: '21228', nama: 'GENTA STYA RAMADHAN', kelas: 'XI TAV', waliKelas: 'Ahmad Rubangi, S.T' },
+                { nis: '21229', nama: 'GILANG RIZKON RAMADANI', kelas: 'XI TAV', waliKelas: 'Ahmad Rubangi, S.T' },
+                { nis: '21230', nama: 'HANITA PUJI SUNDARI', kelas: 'XI TAV', waliKelas: 'Ahmad Rubangi, S.T' },
+                { nis: '21231', nama: 'KEYSHA ARSHINTA', kelas: 'XI TAV', waliKelas: 'Ahmad Rubangi, S.T' },
+                { nis: '21232', nama: 'KHALISA IRDIANI', kelas: 'XI TAV', waliKelas: 'Ahmad Rubangi, S.T' },
+                { nis: '21233', nama: 'MAULIDA ALIFATUL \'UYUN', kelas: 'XI TAV', waliKelas: 'Ahmad Rubangi, S.T' },
+                { nis: '21234', nama: 'MEIZA ZAHRATUN NAFI\'AH', kelas: 'XI TAV', waliKelas: 'Ahmad Rubangi, S.T' },
+                { nis: '21235', nama: 'MOHAMAD RIZKI AGUS SETIAWAN', kelas: 'XI TAV', waliKelas: 'Ahmad Rubangi, S.T' },
+                { nis: '21236', nama: 'NAZWATUL ISNAENI', kelas: 'XI TAV', waliKelas: 'Ahmad Rubangi, S.T' },
+                { nis: '21237', nama: 'NISWI ANGGRAENI', kelas: 'XI TAV', waliKelas: 'Ahmad Rubangi, S.T' },
+                { nis: '21238', nama: 'OLIVIA REGINA PUTRI', kelas: 'XI TAV', waliKelas: 'Ahmad Rubangi, S.T' },
+                { nis: '21239', nama: 'SATRIO BAGUS NUR ROKHMAN', kelas: 'XI TAV', waliKelas: 'Ahmad Rubangi, S.T' },
+                { nis: '21240', nama: 'SRI PUTRI LESTARI', kelas: 'XI TAV', waliKelas: 'Ahmad Rubangi, S.T' },
+                { nis: '21241', nama: 'YULIANA', kelas: 'XI TAV', waliKelas: 'Ahmad Rubangi, S.T' },
+                { nis: '21242', nama: 'ZAKIAN AKMAL RIDO', kelas: 'XI TAV', waliKelas: 'Ahmad Rubangi, S.T' },
+                { nis: '21243', nama: 'ZIDNA KHOIRUNNIZAR', kelas: 'XI TAV', waliKelas: 'Ahmad Rubangi, S.T' },
+                { nis: '21244', nama: 'ADITYA FATKHUL HUSAIN', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21245', nama: 'AFIFAH CHOERIYAH', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21246', nama: 'AHMAD RIZQI APRIYANTO', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21247', nama: 'ANGGER AJI WIGUNO', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21248', nama: 'ANISA HASNA ZAKIYYAH', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21249', nama: 'ANNISA FITRI', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21250', nama: 'ANTON PRAYOGI', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21251', nama: 'ARYA WINATA', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21252', nama: 'AULIA FARAMITA', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21253', nama: 'BAGAS ARDIYAN SAPUTRA', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21254', nama: 'DESTYO MAULANA PUTRA', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21255', nama: 'GALIH GANENDRA KUSUMA WIJAYA', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21256', nama: 'HABIBI KEYZA AL-HAFIDS', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21257', nama: 'ILHAM FATUROHMAN', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21258', nama: 'IZAL NUR ROHMAN', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21259', nama: 'JULIA PUTRI', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21260', nama: '(keluar)', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21261', nama: 'MUHAMMAD FATKHUR RIZKI', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21262', nama: 'MIFTAKHUL FIRZA', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21263', nama: 'MOCH. VANO DINNAR WIDIANTO', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21264', nama: 'MOHAMAD RAFLI AZZAINI', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21265', nama: 'MOHAMMAD ULINNUHA', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21266', nama: 'MUHAIMIN NIZAM', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21267', nama: 'MUHAMMAD RIBKHAN SAROFI', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21268', nama: 'MUHAMMAD LUCKYANTO', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21269', nama: 'MUHAMMAD RIZKY MUSLIM', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21270', nama: 'MUHAMMAD SYAFIQ SULCHAN', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21271', nama: 'NAFIZ ALFIYANSAH', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21272', nama: 'NAIMA PRATIWI', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21273', nama: 'NIHAYATUS SA\'ADAH', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21274', nama: 'NILNA NISWATUN NAJA', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21275', nama: 'NUR FAQIH', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21276', nama: 'RAFFI IBNU ALFARISKY', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21277', nama: 'RAFI JUNIANTO', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21278', nama: 'RANGGA SAPUTRA', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21279', nama: 'RIZKY PUTRA PRATAMA', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21280', nama: 'SETIYANA NUR SOLEKHAH', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21281', nama: 'SYAFIQ MUJAHIDIN', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21282', nama: 'TOIF FATUROHMAN', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21283', nama: 'YULIA RAHMA SHOLEHAH', kelas: 'XI TEI A', waliKelas: 'Eni Rahmati, S.Pd.I' },
+                { nis: '21284', nama: 'ADE KHOIRUL MA\'RUF', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21285', nama: 'ADITHIYA ANUGRAH SAPUTRA', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21286', nama: 'AGUS TINA ZAHRAENI', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21287', nama: 'AHMAD IBNU TEMMY', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21288', nama: 'ALIFUDDIN AZZAM', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21289', nama: 'ALZENA RAYYA AFDILAH', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21290', nama: 'ANISA NUR HIDAYAH', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21291', nama: 'ARKAM GILANG RAMADHAN', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21292', nama: 'ATINA MUTIA NABILA', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21293', nama: 'CHAIRUL AMAR', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21294', nama: 'DINDA KHANSA MUTHI\'AH', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21295', nama: 'FATIH SABILUL NGULUM', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21296', nama: 'FEBRIAN RASYA SAPUTRA', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21297', nama: 'FIQI FAJRIYATUL KUMALA', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21298', nama: 'GANI SANDY PRAYOGA', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21299', nama: 'HILMA SAKINAH', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21301', nama: 'JEFREY AL GHIFARI', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21302', nama: 'LATIF RISIQ RAMADHAN', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21303', nama: 'LILLY MARSYA ALENA', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21304', nama: 'LIYANA UMU BAROKAH', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21305', nama: 'MUHAMMAD FADLAN IZZAN', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21306', nama: 'MUHAMMAD RIZKY PRATAMA', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21307', nama: 'NUR FIQO SEPTIYAN RAMADHAN', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21308', nama: 'NURI ZAHROTUN NISA BI BI FAHMI DINILLAH', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21309', nama: 'RAFA AFRIANTONY', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21310', nama: 'RAMDHANI HIBATILLAH HASANIN', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21311', nama: 'REZKY ADIT TIYA', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21312', nama: 'RIDWAN ADHA PRAKOSO', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21313', nama: 'RIO AHMAD HANAFI', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21314', nama: 'RISMA EKA SETYANI', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21315', nama: 'RIZKI RAMADANI', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21316', nama: 'ROUDLOTUL LAILIYAH', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21317', nama: 'RULY AGIL SAPUTRO', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21318', nama: 'SATRIO BEKTI ARDIANSYAH', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21319', nama: 'SENTANA DEWA AJI', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21320', nama: 'SENTANU DEWA AJI', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21321', nama: 'ZAENAL SUPARI', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21322', nama: 'ZAHRA APRILLIA ARINDA', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' },
+                { nis: '21323', nama: 'ZHAULA RIZKI FAKHRIZA', kelas: 'XI TEI B', waliKelas: 'Wahid Mashuri, S.Pd' }
+            ];
+
+            const SEED_GURU = [
+                { nip: 'G-001', nama: 'Bapak Muhtadin, S.Pd.', elemen: 'Dasar Teknik Elektronika', pin: '1234' },
+                { nip: 'G-002', nama: 'Bapak Damar Prayekti, S.T.', elemen: 'Dasar Teknik Elektronika', pin: '1234' },
+                { nip: 'G-003', nama: 'Bapak Damar Prayekti, S.T.', elemen: 'Kreatif Inovasi Kewirausahaan', pin: '1234' },
+                { nip: 'G-004', nama: 'Bapak Damar Prayekti, S.T.', elemen: 'Mapel Pilihan', pin: '1234' },
+                { nip: 'G-005', nama: 'Bapak Damar Prayekti, S.T.', elemen: 'Sistem Audio Video', pin: '1234' },
+                { nip: 'G-006', nama: 'Bapak Damar Prayekti, S.T.', elemen: 'Pemrograman Mikrokontroller', pin: '1234' },
+                { nip: 'G-007', nama: 'Bapak Humam Afrizal Hanafi,S.Pd.', elemen: 'Kreatif Inovasi Kewirausahaan', pin: '1234' },
+                { nip: 'G-008', nama: 'Bapak Humam Afrizal Hanafi,S.Pd.', elemen: 'Mapel Pilihan', pin: '1234' },
+                { nip: 'G-009', nama: 'Bapak Humam Afrizal Hanafi,S.Pd.', elemen: 'Sistem Audio Video', pin: '1234' },
+                { nip: 'G-010', nama: 'Bapak Humam Afrizal Hanafi,S.Pd.', elemen: 'Pemrograman Mikrokontroller', pin: '1234' },
+                { nip: 'G-007-AR', nama: 'Bapak Ahmad Rubangi, S.T.', elemen: 'Kreatif Inovasi Kewirausahaan', pin: '1234' },
+                { nip: 'G-009-AR', nama: 'Bapak Ahmad Rubangi, S.T.', elemen: 'Mapel Pilihan', pin: '1234' },
+                { nip: 'G-010-AR', nama: 'Bapak Ahmad Rubangi, S.T.', elemen: 'Sistem Audio Video', pin: '1234' },
+                { nip: 'G-011', nama: 'Bapak Ahmad Rubangi, S.T.', elemen: 'Pemrograman Mikrokontroller', pin: '1234' },
+                { nip: 'G-011-RE', nama: 'Bapak Ahmad Rubangi, S.T.', elemen: 'Rangkaian Elektronika', pin: '1234' },
+                { nip: 'G-012', nama: 'Bapak Wiwit Adi Saputro, S.T.', elemen: 'Kreatif Inovasi Kewirausahaan', pin: '1234' },
+                { nip: 'G-009-WA', nama: 'Bapak Wiwit Adi Saputro, S.T.', elemen: 'Mapel Pilihan', pin: '1234' },
+                { nip: 'G-010-WA', nama: 'Bapak Wiwit Adi Saputro, S.T.', elemen: 'Sistem Audio Video', pin: '1234' },
+                { nip: 'G-011-WA', nama: 'Bapak Wiwit Adi Saputro, S.T.', elemen: 'Pemrograman Mikrokontroller', pin: '1234' },
+                { nip: 'G-012-WA', nama: 'Bapak Wiwit Adi Saputro, S.T.', elemen: 'Rangkaian Elektronika', pin: '1234' },
+                { nip: 'G-013', nama: 'Bapak Ismanto, S.T.', elemen: 'Kreatif Inovasi Kewirausahaan', pin: '1234' },
+                { nip: 'G-014', nama: 'Bapak Ismanto, S.T.', elemen: 'Mapel Pilihan', pin: '1234' },
+                { nip: 'G-015', nama: 'Bapak Ismanto, S.T.', elemen: 'Sistem Kendali Industri', pin: '1234' },
+                { nip: 'G-016', nama: 'Bapak Ismanto, S.T.', elemen: 'Pemrograman Mikrokontroller', pin: '1234' },
+                { nip: 'G-017', nama: 'Bapak Ismanto, S.T.', elemen: 'Rangkaian Elektronika', pin: '1234' },
+                { nip: 'G-018', nama: 'Bapak Mohamad Makhrus, S.T.', elemen: 'Kreatif Inovasi Kewirausahaan', pin: '1234' },
+                { nip: 'G-019', nama: 'Bapak Mohamad Makhrus, S.T.', elemen: 'Mapel Pilihan', pin: '1234' },
+                { nip: 'G-020', nama: 'Bapak Mohamad Makhrus, S.T.', elemen: 'Sistem Kendali Industri', pin: '1234' },
+                { nip: 'G-021', nama: 'Bapak Mohamad Makhrus, S.T.', elemen: 'Pemrograman Mikrokontroller', pin: '1234' },
+                { nip: 'G-022', nama: 'Bapak Mohamad Makhrus, S.T.', elemen: 'Rangkaian Elektronika', pin: '1234' }
+            ];
+
+            const SEED_NILAI = [
+                {
+                    id: 'N-101',
+                    nis: '10201',
+                    nama: 'Budi Santoso',
+                    kelas: 'X-IPA-1',
+                    semester: 'Semester Gasal',
+                    elemenKompetensi: 'Algoritma & Pemrograman',
+                    nh1: 86,
+                    nh2: 88,
+                    nh3: 90,
+                    atsgs: 87,
+                    atsgn: '',
+                    asas: 89,
+                    mapil: '',
+                    kik: '',
+                    catatan: 'Pemahaman logika percabangan dan perulangan sangat baik.',
+                    linkDrive: 'https://drive.google.com/file/d/1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms/view',
+                    guruPenginput: 'Bapak Andi Wijaya, S.Pd.'
+                },
+                {
+                    id: 'N-102',
+                    nis: '10201',
+                    nama: 'Budi Santoso',
+                    kelas: 'X-IPA-1',
+                    semester: 'Semester Genap',
+                    elemenKompetensi: 'Algoritma & Pemrograman',
+                    nh1: 88,
+                    nh2: 91,
+                    nh3: 89,
+                    atsgs: '',
+                    atsgn: 90,
+                    asas: 92,
+                    mapil: '',
+                    kik: '',
+                    catatan: 'Konsisten menyelesaikan latihan modul tepat waktu.',
+                    linkDrive: 'https://drive.google.com/file/d/1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms/view',
+                    guruPenginput: 'Bapak Andi Wijaya, S.Pd.'
+                },
+                {
+                    id: 'N-103',
+                    nis: '10202',
+                    nama: 'Siti Aminah',
+                    kelas: 'X-IPA-1',
+                    semester: 'Semester Gasal',
+                    elemenKompetensi: 'Algoritma & Pemrograman',
+                    nh1: 92,
+                    nh2: 94,
+                    nh3: 91,
+                    atsgs: 93,
+                    atsgn: '',
+                    asas: 95,
+                    mapil: '',
+                    kik: '',
+                    catatan: 'Sangat teliti dalam dokumentasi kode dan pengujian kasus.',
+                    linkDrive: '',
+                    guruPenginput: 'Bapak Andi Wijaya, S.Pd.'
+                },
+                {
+                    id: 'N-104',
+                    nis: '10203',
+                    nama: 'Rizky Pratama',
+                    kelas: 'XI-IPA-1',
+                    semester: 'Semester Gasal',
+                    elemenKompetensi: 'Analisis Data & Statistika',
+                    nh1: 84,
+                    nh2: 86,
+                    nh3: 85,
+                    atsgs: 88,
+                    atsgn: '',
+                    asas: 87,
+                    mapil: 89,
+                    kik: 86,
+                    catatan: 'Baik dalam membaca distribusi data; tingkatkan ketelitian interpretasi.',
+                    linkDrive: 'https://drive.google.com/file/d/1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms/view',
+                    guruPenginput: 'Ibu Dewi Lestari, M.Pd.'
+                },
+                {
+                    id: 'N-105',
+                    nis: '10204',
+                    nama: 'Aulia Putri',
+                    kelas: 'XII-IPS-1',
+                    semester: 'Semester Genap',
+                    elemenKompetensi: 'Analisis Data & Statistika',
+                    nh1: 90,
+                    nh2: 89,
+                    nh3: 92,
+                    atsgs: '',
+                    atsgn: 91,
+                    asas: 93,
+                    mapil: 90,
+                    kik: 92,
+                    catatan: 'Analisis studi kasus sosial-ekonomi terstruktur dan komprehensif.',
+                    linkDrive: '',
+                    guruPenginput: 'Ibu Dewi Lestari, M.Pd.'
+                }
+            ];
+
+            function cloneSeed(arr) {
+                return JSON.parse(JSON.stringify(arr));
+            }
+
+            function loadDriveConfig() {
+                try {
+                    const raw = localStorage.getItem(STORAGE_KEYS.driveConfig);
+                    if (!raw) return cloneSeed(DEFAULT_DRIVE_CONFIG);
+                    return Object.assign(cloneSeed(DEFAULT_DRIVE_CONFIG), JSON.parse(raw));
+                } catch (err) {
+                    return cloneSeed(DEFAULT_DRIVE_CONFIG);
+                }
+            }
+
+            function persistDriveConfig() {
+                try {
+                    localStorage.setItem(STORAGE_KEYS.driveConfig, JSON.stringify(state.driveConfig));
+                } catch (err) {
+                    showToast('Gagal menyimpan konfigurasi server Google Drive.');
+                }
+            }
+
+            function loadList(key, seed) {
+                try {
+                    const raw = localStorage.getItem(key);
+                    if (!raw) {
+                        const initial = cloneSeed(seed);
+                        localStorage.setItem(key, JSON.stringify(initial));
+                        return initial;
+                    }
+                    const parsed = JSON.parse(raw);
+                    return Array.isArray(parsed) ? parsed : cloneSeed(seed);
+                } catch (err) {
+                    return cloneSeed(seed);
+                }
+            }
+
+            const state = {
+                activeTab: 'siswa',
+                murid: loadList(STORAGE_KEYS.murid, SEED_MURID),
+                guru: loadList(STORAGE_KEYS.guru, SEED_GURU),
+                nilai: loadList(STORAGE_KEYS.nilai, SEED_NILAI),
+                driveConfig: loadDriveConfig(),
+                isSyncing: false,
+                loggedInGuru: null,
+                adminAuthenticated: false,
+                currentSearchedNis: '22041',
+                activeGasTab: 'code'
+            };
+
+            function saveState(options = {}) {
+                try {
+                    localStorage.setItem(STORAGE_KEYS.murid, JSON.stringify(state.murid));
+                    localStorage.setItem(STORAGE_KEYS.guru, JSON.stringify(state.guru));
+                    localStorage.setItem(STORAGE_KEYS.nilai, JSON.stringify(state.nilai));
+                } catch (err) {
+                    showToast('Gagal menyimpan data ke penyimpanan lokal browser.');
+                }
+                refreshSyncBadge();
+                refreshAllViews();
+                if (options.pushToDrive !== false && state.driveConfig.webAppUrl && state.driveConfig.autoSync) {
+                    pushAllDataToDriveServer(false);
+                }
+            }
+
+            function refreshSyncBadge() {
+                const badge = document.getElementById('syncStatusBadge');
+                if (!badge) return;
+                const hasServer = Boolean(String(state.driveConfig.webAppUrl || '').trim());
+                const modeLabel = state.isSyncing
+                    ? 'Sinkronisasi Drive...'
+                    : hasServer
+                    ? 'Google Drive Terhubung'
+                    : 'Mode Lokal (Belum Terhubung Drive)';
+                badge.textContent =
+                    modeLabel +
+                    ' • ' +
+                    state.murid.length +
+                    ' Murid • ' +
+                    state.guru.length +
+                    ' Guru • ' +
+                    state.nilai.length +
+                    ' Nilai';
+            }
+
+            function openDriveConfigModal() {
+                const urlInput = document.getElementById('driveWebAppUrlInput');
+                const folderInput = document.getElementById('driveFolderIdInput');
+                const autoSyncBox = document.getElementById('driveAutoSyncCheckbox');
+                if (urlInput) urlInput.value = state.driveConfig.webAppUrl || '';
+                if (folderInput) folderInput.value = state.driveConfig.folderId || '';
+                if (autoSyncBox) autoSyncBox.checked = Boolean(state.driveConfig.autoSync);
+                document.getElementById('driveConfigModal')?.classList.remove('hidden');
+            }
+
+            function closeDriveConfigModal() {
+                document.getElementById('driveConfigModal')?.classList.add('hidden');
+            }
+
+            async function handleSaveDriveConfig(event) {
+                if (event) event.preventDefault();
+                const urlVal = String(document.getElementById('driveWebAppUrlInput')?.value || '').trim();
+                const folderVal = String(document.getElementById('driveFolderIdInput')?.value || '').trim();
+                const autoSyncVal = Boolean(document.getElementById('driveAutoSyncCheckbox')?.checked);
+
+                if (urlVal && !/^https:\/\/script\.google\.com\/macros\/s\/.+/i.test(urlVal)) {
+                    showToast('Masukkan URL Web App Google Apps Script yang valid (https://script.google.com/macros/s/...).');
+                    return;
+                }
+
+                state.driveConfig.webAppUrl = urlVal;
+                state.driveConfig.folderId = folderVal;
+                state.driveConfig.autoSync = autoSyncVal;
+                persistDriveConfig();
+                refreshSyncBadge();
+                closeDriveConfigModal();
+
+                if (urlVal) {
+                    await syncFromDriveServer(true);
+                } else {
+                    showToast('Konfigurasi server Google Drive dikosongkan.');
+                }
+            }
+
+            function requestDriveJsonp(urlWithParams, timeoutMs = 10000) {
+                return new Promise((resolve, reject) => {
+                    const cbName = '__edudriveCb_' + Date.now() + '_' + Math.floor(Math.random() * 100000);
+                    const script = document.createElement('script');
+                    const sep = urlWithParams.indexOf('?') === -1 ? '?' : '&';
+                    const timer = setTimeout(() => {
+                        cleanup();
+                        reject(new Error('Waktu tunggu koneksi Google Drive habis.'));
+                    }, timeoutMs);
+
+                    function cleanup() {
+                        clearTimeout(timer);
+                        try {
+                            delete window[cbName];
+                        } catch (e) {
+                            window[cbName] = undefined;
+                        }
+                        if (script.parentNode) {
+                            script.parentNode.removeChild(script);
+                        }
+                    }
+
+                    window[cbName] = function (data) {
+                        cleanup();
+                        resolve(data);
+                    };
+
+                    script.src = urlWithParams + sep + 'callback=' + encodeURIComponent(cbName);
+                    script.onerror = function () {
+                        cleanup();
+                        reject(new Error('Gagal memuat respons dari server Google Drive.'));
+                    };
+                    document.body.appendChild(script);
+                });
+            }
+
+            async function callDriveGet(action = 'getAll') {
+                const baseUrl = String(state.driveConfig.webAppUrl || '').trim();
+                if (!baseUrl) {
+                    throw new Error('URL Web App Google Apps Script belum diatur.');
+                }
+                const folderParam = state.driveConfig.folderId
+                    ? '&folderId=' + encodeURIComponent(state.driveConfig.folderId)
+                    : '';
+                const targetUrl = baseUrl + '?action=' + encodeURIComponent(action) + folderParam;
+
+                try {
+                    const res = await fetch(targetUrl, { method: 'GET', cache: 'no-store' });
+                    if (!res.ok) {
+                        throw new Error('HTTP ' + res.status);
+                    }
+                    return await res.json();
+                } catch (fetchErr) {
+                    return await requestDriveJsonp(targetUrl);
+                }
+            }
+
+            async function testDriveConnection() {
+                const tempUrl = String(document.getElementById('driveWebAppUrlInput')?.value || '').trim();
+                if (!tempUrl) {
+                    showToast('Isi URL Web App Google Apps Script terlebih dahulu.');
+                    return;
+                }
+                const previousUrl = state.driveConfig.webAppUrl;
+                state.driveConfig.webAppUrl = tempUrl;
+                state.isSyncing = true;
+                refreshSyncBadge();
+                try {
+                    const payload = await callDriveGet('ping');
+                    showToast(
+                        payload && payload.message
+                            ? 'Koneksi berhasil: ' + payload.message
+                            : 'Koneksi ke server Google Drive berhasil!'
+                    );
+                } catch (err) {
+                    showToast('Koneksi gagal: ' + err.message);
+                } finally {
+                    state.driveConfig.webAppUrl = previousUrl;
+                    state.isSyncing = false;
+                    refreshSyncBadge();
+                }
+            }
+
+            function applyServerDataset(data) {
+                if (!data || typeof data !== 'object') return false;
+                let changed = false;
+
+                if (Array.isArray(data.murid) && data.murid.length > 0) {
+                    state.murid = data.murid.map((m) => ({
+                        nis: String(m.nis || '').trim(),
+                        nama: String(m.nama || '').trim(),
+                        kelas: String(m.kelas || '').trim(),
+                        waliKelas: String(m.waliKelas || m.wali_kelas || '-').trim()
+                    }));
+                    localStorage.setItem(STORAGE_KEYS.murid, JSON.stringify(state.murid));
+                    changed = true;
+                }
+
+                if (Array.isArray(data.guru) && data.guru.length > 0) {
+                    state.guru = data.guru.map((g) => ({
+                        nip: String(g.nip || '').trim(),
+                        nama: String(g.nama || '').trim(),
+                        elemen: String(g.elemen || g.elemenKompetensi || '').trim(),
+                        pin: String(g.pin || '1234').trim()
+                    }));
+                    localStorage.setItem(STORAGE_KEYS.guru, JSON.stringify(state.guru));
+                    changed = true;
+                }
+
+                if (Array.isArray(data.nilai)) {
+                    state.nilai = data.nilai.map((n, idx) => ({
+                        id: String(n.id || 'N-SRV-' + idx),
+                        nis: String(n.nis || '').trim(),
+                        nama: String(n.nama || '').trim(),
+                        kelas: String(n.kelas || '').trim(),
+                        semester: String(n.semester || 'Semester Gasal').trim(),
+                        elemenKompetensi: String(n.elemenKompetensi || n.elemen || '').trim(),
+                        nh1: n.nh1 ?? '',
+                        nh2: n.nh2 ?? '',
+                        nh3: n.nh3 ?? '',
+                        atsgs: n.atsgs ?? '',
+                        atsgn: n.atsgn ?? '',
+                        asas: n.asas ?? '',
+                        mapil: n.mapil ?? '',
+                        kik: n.kik ?? '',
+                        catatan: String(n.catatan || '').trim(),
+                        linkDrive: String(n.linkDrive || n.link_drive || '').trim(),
+                        guruPenginput: String(n.guruPenginput || n.guru || '').trim()
+                    }));
+                    localStorage.setItem(STORAGE_KEYS.nilai, JSON.stringify(state.nilai));
+                    changed = true;
+                }
+
+                return changed;
+            }
+
+            async function syncFromDriveServer(notify = true) {
+                const baseUrl = String(state.driveConfig.webAppUrl || '').trim();
+                if (!baseUrl) {
+                    if (notify) {
+                        openDriveConfigModal();
+                        showToast('Atur URL Web App Google Apps Script terlebih dahulu.');
+                    }
+                    return;
+                }
+
+                state.isSyncing = true;
+                refreshSyncBadge();
+                try {
+                    const responseData = await callDriveGet('getAll');
+                    const payload = responseData && responseData.data ? responseData.data : responseData;
+                    const updated = applyServerDataset(payload);
+                    state.driveConfig.lastSyncAt = new Date().toISOString();
+                    persistDriveConfig();
+                    refreshAllViews();
+                    if (notify) {
+                        showToast(
+                            updated
+                                ? 'Data berhasil disinkronkan dari Google Drive.'
+                                : 'Terhubung ke Google Drive (belum ada baris data baru di sheet).'
+                        );
+                    }
+                } catch (err) {
+                    if (notify) {
+                        showToast('Gagal sinkronisasi dari Google Drive: ' + err.message);
+                    }
+                } finally {
+                    state.isSyncing = false;
+                    refreshSyncBadge();
+                }
+            }
+
+            async function pushAllDataToDriveServer(notify = false) {
+                const baseUrl = String(state.driveConfig.webAppUrl || '').trim();
+                if (!baseUrl) return;
+
+                state.isSyncing = true;
+                refreshSyncBadge();
+                try {
+                    const bodyPayload = {
+                        action: 'saveAll',
+                        folderId: state.driveConfig.folderId || '',
+                        murid: state.murid,
+                        guru: state.guru,
+                        nilai: state.nilai
+                    };
+
+                    await fetch(baseUrl, {
+                        method: 'POST',
+                        mode: 'no-cors',
+                        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                        body: JSON.stringify(bodyPayload)
+                    });
+
+                    state.driveConfig.lastSyncAt = new Date().toISOString();
+                    persistDriveConfig();
+                    if (notify) {
+                        showToast('Data dikirim ke server Google Drive.');
+                    }
+                } catch (err) {
+                    if (notify) {
+                        showToast('Gagal mengirim data ke Google Drive: ' + err.message);
+                    }
+                } finally {
+                    state.isSyncing = false;
+                    refreshSyncBadge();
+                }
+            }
+
+            function switchTab(tabName) {
+                const validTabs = ['siswa', 'guru', 'admin'];
+                const targetTab = validTabs.includes(tabName) ? tabName : 'siswa';
+                state.activeTab = targetTab;
+
+                validTabs.forEach((name) => {
+                    const btn = document.getElementById('tab-btn-' + name);
+                    const panel = document.getElementById('tab-panel-' + name);
+                    const isActive = name === targetTab;
+
+                    if (btn) {
+                        btn.classList.toggle('bg-blue-600', isActive);
+                        btn.classList.toggle('text-white', isActive);
+                        btn.classList.toggle('shadow-sm', isActive);
+                        btn.classList.toggle('text-slate-600', !isActive);
+                        btn.classList.toggle('hover:bg-slate-100', !isActive);
+                    }
+                    if (panel) {
+                        panel.classList.toggle('hidden', !isActive);
+                    }
+                });
+
+                refreshAllViews();
+            }
+
+            function populateDemoNisButtons() {
+                const container = document.getElementById('demoNisButtons');
+                if (!container) return;
+                const demoList = state.murid.slice(0, 4);
+                container.innerHTML = demoList
+                    .map((m) => {
+                        return (
+                            '<button type="button" onclick="quickSearchNis(\'' +
+                            escapeHtml(m.nis) +
+                            '\')" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-blue-50 hover:text-blue-700 text-slate-700 text-xs font-semibold border border-slate-200 transition cursor-pointer">' +
+                            escapeHtml(m.nis) +
+                            ' • ' +
+                            escapeHtml(m.nama.split(' ')[0]) +
+                            '</button>'
+                        );
+                    })
+                    .join('');
+            }
+
+            function quickSearchNis(nis) {
+                const input = document.getElementById('studentNisInput');
+                if (input) input.value = nis;
+                state.currentSearchedNis = String(nis).trim();
+                renderStudentPortal();
+            }
+
+            function handleStudentSearch(event) {
+                if (event) event.preventDefault();
+                const input = document.getElementById('studentNisInput');
+                const nis = input ? String(input.value).trim() : '';
+                if (!nis) {
+                    showToast('Masukkan NIS murid terlebih dahulu.');
+                    return;
+                }
+                state.currentSearchedNis = nis;
+                renderStudentPortal();
+            }
+
+            function populateStudentFilterDropdowns(studentGrades) {
+                const elemenSelect = document.getElementById('studentFilterElemen');
+                if (!elemenSelect) return;
+                const previousElemen = elemenSelect.value;
+                const elements = Array.from(
+                    new Set(
+                        studentGrades
+                            .map((g) => String(g.elemenKompetensi || '').trim())
+                            .filter(Boolean)
+                    )
+                );
+                elemenSelect.innerHTML =
+                    '<option value="">Semua Elemen Kompetensi</option>' +
+                    elements
+                        .map((el) => '<option value="' + escapeHtml(el) + '">' + escapeHtml(el) + '</option>')
+                        .join('');
+                if (elements.includes(previousElemen)) {
+                    elemenSelect.value = previousElemen;
+                }
+            }
+
+            function renderStudentPortal() {
+                const container = document.getElementById('studentResultContainer');
+                if (!container) return;
+
+                const nis = String(state.currentSearchedNis || '').trim();
+                const input = document.getElementById('studentNisInput');
+                if (input && !input.value && nis) {
+                    input.value = nis;
+                }
+
+                if (!nis) {
+                    container.innerHTML =
+                        '<div class="bg-white rounded-2xl border border-slate-200 p-8 text-center shadow-sm"><p class="text-sm text-slate-500">Masukkan NIS murid untuk menampilkan rekap nilai.</p></div>';
+                    return;
+                }
+
+                const student = state.murid.find((m) => String(m.nis).trim() === nis);
+                const allStudentGrades = state.nilai.filter((n) => String(n.nis).trim() === nis);
+
+                if (!student && allStudentGrades.length === 0) {
+                    container.innerHTML =
+                        '<div class="bg-white rounded-2xl border border-rose-200 p-8 text-center shadow-sm">' +
+                        '<h3 class="text-base font-bold text-rose-700">Data Murid Tidak Ditemukan</h3>' +
+                        '<p class="text-sm text-slate-500 mt-1">Tidak ditemukan data untuk NIS <span class="font-semibold">' +
+                        escapeHtml(nis) +
+                        '</span>. Periksa kembali NIS atau gunakan tombol NIS demo.</p>' +
+                        '</div>';
+                    return;
+                }
+
+                populateStudentFilterDropdowns(allStudentGrades);
+
+                const displayStudent = student || {
+                    nis: nis,
+                    nama: allStudentGrades[0].nama || 'Murid',
+                    kelas: allStudentGrades[0].kelas || '-',
+                    waliKelas: '-'
+                };
+
+                const semesterFilter = document.getElementById('studentFilterSemester')?.value || '';
+                const elemenFilter = document.getElementById('studentFilterElemen')?.value || '';
+
+                const filteredGrades = allStudentGrades.filter((item) => {
+                    const matchSemester = !semesterFilter || item.semester === semesterFilter;
+                    const matchElemen = !elemenFilter || item.elemenKompetensi === elemenFilter;
+                    return matchSemester && matchElemen;
+                });
+
+                const averages = filteredGrades
+                    .map((item) => computeAverage(item))
+                    .filter((avg) => avg !== null);
+
+                const overallAvg =
+                    averages.length > 0
+                        ? (averages.reduce((a, b) => a + b, 0) / averages.length).toFixed(2)
+                        : '-';
+
+                const numericAvg = Number(overallAvg);
+                const predikat =
+                    overallAvg === '-'
+                        ? '-'
+                        : numericAvg >= 90
+                        ? 'A (Sangat Baik)'
+                        : numericAvg >= 80
+                        ? 'B (Baik)'
+                        : numericAvg >= 75
+                        ? 'C (Cukup)'
+                        : 'D (Perlu Pendampingan)';
+
+                const statusKetuntasan =
+                    overallAvg === '-'
+                        ? 'Belum Ada Nilai'
+                        : numericAvg >= 75
+                        ? 'Tuntas KKM (≥ 75)'
+                        : 'Remedial (< 75)';
+
+                const activeKeys = getActiveScoreKeys(
+                    displayStudent.kelas,
+                    semesterFilter || (filteredGrades[0] && filteredGrades[0].semester) || 'Semester Gasal'
+                );
+
+                const headerCells = activeKeys
+                    .map((k) => '<th class="py-3 px-2.5 text-center">' + escapeHtml(getScoreLabel(k)) + '</th>')
+                    .join('');
+
+                const tableRows = filteredGrades
+                    .map((item) => {
+                        const rowKeys = getActiveScoreKeys(item.kelas || displayStudent.kelas, item.semester);
+                        const scoreCells = rowKeys
+                            .map(
+                                (k) =>
+                                    '<td class="py-3 px-2.5 text-center font-medium text-slate-700">' +
+                                    escapeHtml(formatScoreCell(item[k])) +
+                                    '</td>'
+                            )
+                            .join('');
+                        const avgVal = computeAverage(item);
+                        const avgText = avgVal === null ? '-' : avgVal.toFixed(2);
+                        const driveBtn = item.linkDrive
+                            ? '<button type="button" onclick="openDriveModalById(\'' +
+                              escapeHtml(item.id) +
+                              '\')" class="px-2.5 py-1 rounded-lg bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs font-semibold cursor-pointer">Lihat Berkas</button>'
+                            : '<span class="text-xs text-slate-400">Tidak ada</span>';
+
+                        return (
+                            '<tr class="hover:bg-slate-50/70">' +
+                            '<td class="py-3 px-3"><div class="font-semibold text-slate-900">' +
+                            escapeHtml(item.elemenKompetensi) +
+                            '</div><div class="text-xs text-slate-500">' +
+                            escapeHtml(item.semester) +
+                            ' • ' +
+                            escapeHtml(item.guruPenginput || '-') +
+                            '</div></td>' +
+                            scoreCells +
+                            '<td class="py-3 px-2.5 text-center font-bold text-blue-700">' +
+                            escapeHtml(avgText) +
+                            '</td>' +
+                            '<td class="py-3 px-3 text-xs text-slate-600 max-w-xs">' +
+                            escapeHtml(item.catatan || '-') +
+                            '</td>' +
+                            '<td class="py-3 px-3 text-center no-print">' +
+                            driveBtn +
+                            '</td>' +
+                            '</tr>'
+                        );
+                    })
+                    .join('');
+
+                const mobileCards = filteredGrades
+                    .map((item) => {
+                        const rowKeys = getActiveScoreKeys(item.kelas || displayStudent.kelas, item.semester);
+                        const badges = rowKeys
+                            .map(
+                                (k) =>
+                                    '<div class="bg-slate-50 rounded-lg p-2 text-center border border-slate-100"><div class="text-[10px] font-semibold text-slate-500">' +
+                                    escapeHtml(getScoreLabel(k)) +
+                                    '</div><div class="text-sm font-bold text-slate-800 mt-0.5">' +
+                                    escapeHtml(formatScoreCell(item[k])) +
+                                    '</div></div>'
+                            )
+                            .join('');
+                        const avgVal = computeAverage(item);
+                        const driveBtn = item.linkDrive
+                            ? '<button type="button" onclick="openDriveModalById(\'' +
+                              escapeHtml(item.id) +
+                              '\')" class="mt-3 w-full py-2 rounded-xl bg-blue-50 text-blue-700 text-xs font-semibold cursor-pointer">Buka Berkas Google Drive</button>'
+                            : '';
+
+                        return (
+                            '<div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-3">' +
+                            '<div class="flex items-start justify-between gap-2">' +
+                            '<div><div class="font-bold text-slate-900 text-sm">' +
+                            escapeHtml(item.elemenKompetensi) +
+                            '</div><div class="text-xs text-slate-500">' +
+                            escapeHtml(item.semester) +
+                            '</div></div>' +
+                            '<span class="px-2.5 py-1 rounded-lg bg-blue-50 text-blue-700 text-xs font-bold">Rata-rata: ' +
+                            escapeHtml(avgVal === null ? '-' : avgVal.toFixed(2)) +
+                            '</span>' +
+                            '</div>' +
+                            '<div class="grid grid-cols-3 gap-2">' +
+                            badges +
+                            '</div>' +
+                            '<p class="text-xs text-slate-600 bg-slate-50 p-2.5 rounded-lg">Catatan: ' +
+                            escapeHtml(item.catatan || '-') +
+                            '</p>' +
+                            driveBtn +
+                            '</div>'
+                        );
+                    })
+                    .join('');
+
+                const emptyMarkup =
+                    '<div class="bg-white rounded-2xl border border-slate-200 p-6 text-center text-sm text-slate-500">Belum ada data nilai yang sesuai dengan filter yang dipilih.</div>';
+
+                container.innerHTML =
+                    '<div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6">' +
+                    '<div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 pb-4 border-b border-slate-100">' +
+                    '<div>' +
+                    '<div class="flex flex-wrap items-center gap-2">' +
+                    '<h3 class="text-xl font-bold text-slate-900">' +
+                    escapeHtml(displayStudent.nama) +
+                    '</h3>' +
+                    '<span class="px-2.5 py-0.5 rounded-full bg-blue-50 text-blue-700 text-xs font-semibold">NIS: ' +
+                    escapeHtml(displayStudent.nis) +
+                    '</span>' +
+                    '<span class="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold">Kelas: ' +
+                    escapeHtml(displayStudent.kelas) +
+                    '</span>' +
+                    '</div>' +
+                    '<p class="text-xs sm:text-sm text-slate-500 mt-1">Wali Kelas: <span class="font-medium text-slate-700">' +
+                    escapeHtml(displayStudent.waliKelas || '-') +
+                    '</span></p>' +
+                    '</div>' +
+                    '<div class="flex flex-wrap items-center gap-2 no-print">' +
+                    '<button type="button" onclick="window.print()" class="px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold cursor-pointer">Cetak / Simpan Rapor PDF</button>' +
+                    '</div>' +
+                    '</div>' +
+                    '<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-4">' +
+                    '<div class="rounded-xl bg-blue-50/70 border border-blue-100 p-3.5"><div class="text-xs font-semibold text-blue-700 uppercase">Rata-Rata Nilai</div><div class="text-2xl font-bold text-slate-900 mt-1">' +
+                    escapeHtml(overallAvg) +
+                    '</div></div>' +
+                    '<div class="rounded-xl bg-slate-50 border border-slate-200 p-3.5"><div class="text-xs font-semibold text-slate-600 uppercase">Predikat</div><div class="text-base font-bold text-slate-900 mt-1.5">' +
+                    escapeHtml(predikat) +
+                    '</div></div>' +
+                    '<div class="rounded-xl bg-emerald-50/70 border border-emerald-100 p-3.5"><div class="text-xs font-semibold text-emerald-700 uppercase">Status Ketuntasan</div><div class="text-base font-bold text-slate-900 mt-1.5">' +
+                    escapeHtml(statusKetuntasan) +
+                    '</div></div>' +
+                    '</div>' +
+                    '</div>' +
+                    (filteredGrades.length > 0
+                        ? '<div class="hidden md:block bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden"><div class="overflow-x-auto"><table class="w-full text-left border-collapse text-sm"><thead><tr class="border-b border-slate-200 bg-slate-50 text-slate-600 text-xs uppercase"><th class="py-3 px-3">Elemen Kompetensi</th>' +
+                          headerCells +
+                          '<th class="py-3 px-2.5 text-center">Rata-Rata</th><th class="py-3 px-3">Catatan Guru</th><th class="py-3 px-3 text-center no-print">Berkas Drive</th></tr></thead><tbody class="divide-y divide-slate-100">' +
+                          tableRows +
+                          '</tbody></table></div></div><div class="md:hidden space-y-3">' +
+                          mobileCards +
+                          '</div>'
+                        : emptyMarkup);
+            }
+
+            function openDriveModalById(id) {
+                const item = state.nilai.find((n) => String(n.id) === String(id));
+                if (!item) return;
+                const modal = document.getElementById('drivePreviewModal');
+                const titleEl = document.getElementById('driveModalTitle');
+                const bodyEl = document.getElementById('driveModalBody');
+                const linkEl = document.getElementById('driveModalExternalLink');
+                if (!modal || !titleEl || !bodyEl || !linkEl) return;
+
+                const avgVal = computeAverage(item);
+                titleEl.textContent = item.nama + ' — ' + item.elemenKompetensi;
+                linkEl.href = item.linkDrive || '#';
+                bodyEl.innerHTML =
+                    '<div class="grid grid-cols-2 gap-2 bg-slate-50 p-3 rounded-xl border border-slate-200 text-xs">' +
+                    '<div><span class="text-slate-500">NIS:</span> <span class="font-semibold text-slate-800">' +
+                    escapeHtml(item.nis) +
+                    '</span></div>' +
+                    '<div><span class="text-slate-500">Kelas:</span> <span class="font-semibold text-slate-800">' +
+                    escapeHtml(item.kelas) +
+                    '</span></div>' +
+                    '<div><span class="text-slate-500">Semester:</span> <span class="font-semibold text-slate-800">' +
+                    escapeHtml(item.semester) +
+                    '</span></div>' +
+                    '<div><span class="text-slate-500">Rata-Rata:</span> <span class="font-bold text-blue-700">' +
+                    escapeHtml(avgVal === null ? '-' : avgVal.toFixed(2)) +
+                    '</span></div>' +
+                    '</div>' +
+                    '<p class="text-xs text-slate-600"><span class="font-semibold text-slate-800">Catatan Guru:</span> ' +
+                    escapeHtml(item.catatan || '-') +
+                    '</p>' +
+                    '<p class="text-xs text-slate-400 break-all">Tautan: ' +
+                    escapeHtml(item.linkDrive || '-') +
+                    '</p>';
+
+                modal.classList.remove('hidden');
+            }
+
+            function closeDriveModal() {
+                document.getElementById('drivePreviewModal')?.classList.add('hidden');
+            }
+
+            function populateTeacherLoginSelect() {
+                const select = document.getElementById('teacherLoginSelect');
+                if (!select) return;
+                const currentVal = select.value;
+                select.innerHTML = state.guru
+                    .map((g) => {
+                        return (
+                            '<option value="' +
+                            escapeHtml(g.nip) +
+                            '">' +
+                            escapeHtml(g.nama) +
+                            ' (' +
+                            escapeHtml(g.elemen) +
+                            ')</option>'
+                        );
+                    })
+                    .join('');
+                if (state.guru.some((g) => g.nip === currentVal)) {
+                    select.value = currentVal;
+                }
+            }
+
+            function handleTeacherLogin(event) {
+                if (event) event.preventDefault();
+                const nip = document.getElementById('teacherLoginSelect')?.value || '';
+                const pin = String(document.getElementById('teacherPinInput')?.value || '').trim();
+                const errEl = document.getElementById('teacherLoginError');
+                const found = state.guru.find((g) => g.nip === nip);
+
+                if (!found || String(found.pin).trim() !== pin) {
+                    if (errEl) {
+                        errEl.textContent = 'PIN guru tidak sesuai. PIN demo default adalah 1234.';
+                        errEl.classList.remove('hidden');
+                    }
+                    return;
+                }
+
+                if (errEl) errEl.classList.add('hidden');
+                state.loggedInGuru = found;
+                const pinInput = document.getElementById('teacherPinInput');
+                if (pinInput) pinInput.value = '';
+                syncTeacherWorkspaceVisibility();
+                populateGradeStudentDropdown();
+                renderTeacherGradesTable();
+                showToast('Selamat datang, ' + found.nama);
+            }
+
+            function logoutTeacher() {
+                state.loggedInGuru = null;
+                resetGradeForm();
+                syncTeacherWorkspaceVisibility();
+            }
+
+            function syncTeacherWorkspaceVisibility() {
+                const gate = document.getElementById('teacherLoginGate');
+                const workspace = document.getElementById('teacherWorkspace');
+                const activeName = document.getElementById('activeTeacherName');
+                const activeElemen = document.getElementById('activeTeacherElemen');
+
+                if (state.loggedInGuru) {
+                    gate?.classList.add('hidden');
+                    workspace?.classList.remove('hidden');
+                    if (activeName) activeName.textContent = state.loggedInGuru.nama;
+                    if (activeElemen) activeElemen.textContent = state.loggedInGuru.elemen;
+                } else {
+                    gate?.classList.remove('hidden');
+                    workspace?.classList.add('hidden');
+                }
+            }
+
+            function populateGradeStudentDropdown() {
+                const select = document.getElementById('gradeMuridSelect');
+                if (!select) return;
+                const prev = select.value;
+                select.innerHTML =
+                    '<option value="">-- Pilih Murid --</option>' +
+                    state.murid
+                        .map((m) => {
+                            return (
+                                '<option value="' +
+                                escapeHtml(m.nis) +
+                                '">' +
+                                escapeHtml(m.nis) +
+                                ' - ' +
+                                escapeHtml(m.nama) +
+                                ' (' +
+                                escapeHtml(m.kelas) +
+                                ')</option>'
+                            );
+                        })
+                        .join('');
+                if (state.murid.some((m) => m.nis === prev)) {
+                    select.value = prev;
+                }
+            }
+
+            function onGradeStudentSelectChange() {
+                const nis = document.getElementById('gradeMuridSelect')?.value || '';
+                const found = state.murid.find((m) => m.nis === nis);
+                const nisInput = document.getElementById('gradeNis');
+                const kelasInput = document.getElementById('gradeKelas');
+                const elemenInput = document.getElementById('gradeElemen');
+
+                if (found) {
+                    if (nisInput) nisInput.value = found.nis;
+                    if (kelasInput) kelasInput.value = found.kelas;
+                }
+                if (elemenInput && !elemenInput.value && state.loggedInGuru) {
+                    elemenInput.value = state.loggedInGuru.elemen || '';
+                }
+                computeFormLiveAverage();
+            }
+
+            function resetGradeForm() {
+                const editIdEl = document.getElementById('editGradeId');
+                if (editIdEl) editIdEl.value = '';
+                const titleEl = document.getElementById('gradeFormTitle');
+                if (titleEl) titleEl.textContent = 'Input Data Nilai Murid';
+                document.getElementById('cancelEditGradeBtn')?.classList.add('hidden');
+
+                const fields = [
+                    'gradeMuridSelect',
+                    'gradeNis',
+                    'gradeKelas',
+                    'gradeNh1',
+                    'gradeNh2',
+                    'gradeNh3',
+                    'gradeAtsgs',
+                    'gradeAtsgn',
+                    'gradeAsas',
+                    'gradeMapil',
+                    'gradeKik',
+                    'gradeCatatan',
+                    'gradeLinkDrive'
+                ];
+                fields.forEach((id) => {
+                    const el = document.getElementById(id);
+                    if (el) el.value = '';
+                });
+
+                const semEl = document.getElementById('gradeSemester');
+                if (semEl) semEl.value = 'Semester Gasal';
+
+                const elemenEl = document.getElementById('gradeElemen');
+                if (elemenEl) {
+                    elemenEl.value = state.loggedInGuru ? state.loggedInGuru.elemen || '' : '';
+                }
+
+                computeFormLiveAverage();
+            }
+
+            function handleSaveGrade(event) {
+                if (event) event.preventDefault();
+                const editId = document.getElementById('editGradeId')?.value || '';
+                const nis = String(document.getElementById('gradeNis')?.value || '').trim();
+                const kelas = String(document.getElementById('gradeKelas')?.value || '').trim();
+                const semester = document.getElementById('gradeSemester')?.value || 'Semester Gasal';
+                const elemenKompetensi = String(document.getElementById('gradeElemen')?.value || '').trim();
+
+                if (!nis || !kelas || !elemenKompetensi) {
+                    showToast('Lengkapi Murid/NIS, Kelas, dan Elemen Kompetensi.');
+                    return;
+                }
+
+                const studentObj = state.murid.find((m) => String(m.nis).trim() === nis);
+                const namaMurid = studentObj ? studentObj.nama : 'Murid ' + nis;
+
+                const payload = {
+                    id: editId || 'N-' + Date.now(),
+                    nis: nis,
+                    nama: namaMurid,
+                    kelas: kelas,
+                    semester: semester,
+                    elemenKompetensi: elemenKompetensi,
+                    nh1: document.getElementById('gradeNh1')?.value ?? '',
+                    nh2: document.getElementById('gradeNh2')?.value ?? '',
+                    nh3: document.getElementById('gradeNh3')?.value ?? '',
+                    atsgs: document.getElementById('gradeAtsgs')?.value ?? '',
+                    atsgn: document.getElementById('gradeAtsgn')?.value ?? '',
+                    asas: document.getElementById('gradeAsas')?.value ?? '',
+                    mapil: document.getElementById('gradeMapil')?.value ?? '',
+                    kik: document.getElementById('gradeKik')?.value ?? '',
+                    catatan: String(document.getElementById('gradeCatatan')?.value || '').trim(),
+                    linkDrive: String(document.getElementById('gradeLinkDrive')?.value || '').trim(),
+                    guruPenginput: state.loggedInGuru ? state.loggedInGuru.nama : 'Guru'
+                };
+
+                if (editId) {
+                    const idx = state.nilai.findIndex((item) => item.id === editId);
+                    if (idx !== -1) {
+                        state.nilai[idx] = payload;
+                        showToast('Data nilai berhasil diperbarui.');
+                    }
+                } else {
+                    state.nilai.unshift(payload);
+                    showToast('Data nilai baru berhasil disimpan.');
+                }
+
+                saveState();
+                resetGradeForm();
+            }
+
+            function editGradeRecord(id) {
+                const item = state.nilai.find((n) => n.id === id);
+                if (!item) return;
+
+                document.getElementById('editGradeId').value = item.id;
+                document.getElementById('gradeFormTitle').textContent = 'Edit Data Nilai (' + item.nama + ')';
+                document.getElementById('cancelEditGradeBtn')?.classList.remove('hidden');
+
+                const muridSelect = document.getElementById('gradeMuridSelect');
+                if (muridSelect) {
+                    muridSelect.value = state.murid.some((m) => m.nis === item.nis) ? item.nis : '';
+                }
+                document.getElementById('gradeNis').value = item.nis;
+                document.getElementById('gradeKelas').value = item.kelas;
+                document.getElementById('gradeSemester').value = item.semester || 'Semester Gasal';
+                document.getElementById('gradeElemen').value = item.elemenKompetensi;
+                document.getElementById('gradeNh1').value = item.nh1;
+                document.getElementById('gradeNh2').value = item.nh2;
+                document.getElementById('gradeNh3').value = item.nh3;
+                document.getElementById('gradeAtsgs').value = item.atsgs;
+                document.getElementById('gradeAtsgn').value = item.atsgn;
+                document.getElementById('gradeAsas').value = item.asas;
+                document.getElementById('gradeMapil').value = item.mapil;
+                document.getElementById('gradeKik').value = item.kik;
+                document.getElementById('gradeCatatan').value = item.catatan || '';
+                document.getElementById('gradeLinkDrive').value = item.linkDrive || '';
+
+                computeFormLiveAverage();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+
+            function deleteGradeRecord(id) {
+                state.nilai = state.nilai.filter((item) => item.id !== id);
+                saveState();
+                showToast('Data nilai dihapus.');
+            }
+
+            function populateTeacherClassFilter() {
+                const select = document.getElementById('teacherFilterKelas');
+                if (!select) return;
+                const prev = select.value;
+                const classes = Array.from(
+                    new Set(
+                        [...state.murid.map((m) => m.kelas), ...state.nilai.map((n) => n.kelas)]
+                            .map((c) => String(c || '').trim())
+                            .filter(Boolean)
+                    )
+                );
+                select.innerHTML =
+                    '<option value="">Semua Kelas</option>' +
+                    classes
+                        .map((c) => '<option value="' + escapeHtml(c) + '">' + escapeHtml(c) + '</option>')
+                        .join('');
+                if (classes.includes(prev)) select.value = prev;
+            }
+
+            function renderTeacherGradesTable() {
+                const tbody = document.getElementById('teacherGradesTableBody');
+                if (!tbody) return;
+
+                const q = String(document.getElementById('teacherSearchInput')?.value || '')
+                    .trim()
+                    .toLowerCase();
+                const kelasFilter = document.getElementById('teacherFilterKelas')?.value || '';
+                const semesterFilter = document.getElementById('teacherFilterSemester')?.value || '';
+
+                const rows = state.nilai.filter((item) => {
+                    const matchKelas = !kelasFilter || item.kelas === kelasFilter;
+                    const matchSem = !semesterFilter || item.semester === semesterFilter;
+                    const matchQ =
+                        !q ||
+                        String(item.nama).toLowerCase().includes(q) ||
+                        String(item.nis).toLowerCase().includes(q) ||
+                        String(item.elemenKompetensi).toLowerCase().includes(q);
+                    return matchKelas && matchSem && matchQ;
+                });
+
+                if (rows.length === 0) {
+                    tbody.innerHTML =
+                        '<tr><td colspan="6" class="py-6 px-4 text-center text-slate-500 text-sm">Tidak ada data nilai yang cocok.</td></tr>';
+                    return;
+                }
+
+                tbody.innerHTML = rows
+                    .map((item) => {
+                        const keys = getActiveScoreKeys(item.kelas, item.semester);
+                        const summary = keys
+                            .map((k) => getScoreLabel(k) + ':' + formatScoreCell(item[k]))
+                            .join(' • ');
+                        const avg = computeAverage(item);
+
+                        return (
+                            '<tr class="hover:bg-slate-50/70">' +
+                            '<td class="py-3 px-3"><div class="font-semibold text-slate-900">' +
+                            escapeHtml(item.nama) +
+                            '</div><div class="text-xs text-slate-500">NIS ' +
+                            escapeHtml(item.nis) +
+                            ' • ' +
+                            escapeHtml(item.kelas) +
+                            '</div></td>' +
+                            '<td class="py-3 px-3 text-xs font-medium text-slate-700">' +
+                            escapeHtml(item.semester) +
+                            '</td>' +
+                            '<td class="py-3 px-3 text-xs font-medium text-slate-800">' +
+                            escapeHtml(item.elemenKompetensi) +
+                            '</td>' +
+                            '<td class="py-3 px-3 text-xs text-slate-600">' +
+                            escapeHtml(summary) +
+                            '</td>' +
+                            '<td class="py-3 px-3 font-bold text-blue-700">' +
+                            escapeHtml(avg === null ? '-' : avg.toFixed(2)) +
+                            '</td>' +
+                            '<td class="py-3 px-3 whitespace-nowrap"><div class="flex gap-1.5">' +
+                            '<button type="button" onclick="editGradeRecord(\'' +
+                            escapeHtml(item.id) +
+                            '\')" class="px-2.5 py-1 rounded-lg bg-amber-50 hover:bg-amber-100 text-amber-800 text-xs font-semibold cursor-pointer">Edit</button>' +
+                            '<button type="button" onclick="deleteGradeRecord(\'' +
+                            escapeHtml(item.id) +
+                            '\')" class="px-2.5 py-1 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-700 text-xs font-semibold cursor-pointer">Hapus</button>' +
+                            '</div></td>' +
+                            '</tr>'
+                        );
+                    })
+                    .join('');
+            }
+
+            function handleAdminLogin(event) {
+                if (event) event.preventDefault();
+                const pin = String(document.getElementById('adminPinInput')?.value || '').trim();
+                const errEl = document.getElementById('adminLoginError');
+                if (pin !== 'admin123') {
+                    if (errEl) {
+                        errEl.textContent = 'PIN admin salah. PIN default adalah admin123.';
+                        errEl.classList.remove('hidden');
+                    }
+                    return;
+                }
+                if (errEl) errEl.classList.add('hidden');
+                state.adminAuthenticated = true;
+                const input = document.getElementById('adminPinInput');
+                if (input) input.value = '';
+                syncAdminWorkspaceVisibility();
+                renderAdminDashboard();
+                showToast('Akses Dashboard Admin aktif.');
+            }
+
+            function logoutAdmin() {
+                state.adminAuthenticated = false;
+                syncAdminWorkspaceVisibility();
+            }
+
+            function syncAdminWorkspaceVisibility() {
+                const gate = document.getElementById('adminLoginGate');
+                const workspace = document.getElementById('adminWorkspace');
+                if (state.adminAuthenticated) {
+                    gate?.classList.add('hidden');
+                    workspace?.classList.remove('hidden');
+                } else {
+                    gate?.classList.remove('hidden');
+                    workspace?.classList.add('hidden');
+                }
+            }
+
+            function renderAdminDashboard() {
+                const totalMuridEl = document.getElementById('kpiTotalMurid');
+                const totalGuruEl = document.getElementById('kpiTotalGuru');
+                const totalNilaiEl = document.getElementById('kpiTotalNilai');
+                const rataSekolahEl = document.getElementById('kpiRataSekolah');
+
+                if (totalMuridEl) totalMuridEl.textContent = String(state.murid.length);
+                if (totalGuruEl) totalGuruEl.textContent = String(state.guru.length);
+                if (totalNilaiEl) totalNilaiEl.textContent = String(state.nilai.length);
+
+                const avgs = state.nilai.map((n) => computeAverage(n)).filter((v) => v !== null);
+                if (rataSekolahEl) {
+                    rataSekolahEl.textContent =
+                        avgs.length > 0
+                            ? (avgs.reduce((a, b) => a + b, 0) / avgs.length).toFixed(2)
+                            : '-';
+                }
+
+                populateAdminMuridClassFilter();
+                renderAdminMuridTable();
+                renderAdminGuruTable();
+            }
+
+            function populateAdminMuridClassFilter() {
+                const select = document.getElementById('adminMuridClassFilter');
+                if (!select) return;
+                const prev = select.value;
+                const classes = Array.from(
+                    new Set(state.murid.map((m) => String(m.kelas || '').trim()).filter(Boolean))
+                );
+                select.innerHTML =
+                    '<option value="">Semua Kelas</option>' +
+                    classes
+                        .map((c) => '<option value="' + escapeHtml(c) + '">' + escapeHtml(c) + '</option>')
+                        .join('');
+                if (classes.includes(prev)) select.value = prev;
+            }
+
+            function resetMuridForm() {
+                document.getElementById('editMuridOriginalNis').value = '';
+                document.getElementById('muridNisInput').value = '';
+                document.getElementById('muridNamaInput').value = '';
+                document.getElementById('muridKelasInput').value = '';
+                document.getElementById('muridWaliInput').value = '';
+                document.getElementById('saveMuridBtn').textContent = 'Simpan Murid';
+                document.getElementById('cancelEditMuridBtn')?.classList.add('hidden');
+            }
+
+            function handleSaveMurid(event) {
+                if (event) event.preventDefault();
+                const originalNis = String(document.getElementById('editMuridOriginalNis')?.value || '').trim();
+                const nis = String(document.getElementById('muridNisInput')?.value || '').trim();
+                const nama = String(document.getElementById('muridNamaInput')?.value || '').trim();
+                const kelas = String(document.getElementById('muridKelasInput')?.value || '').trim();
+                const waliKelas = String(document.getElementById('muridWaliInput')?.value || '').trim() || '-';
+
+                if (!nis || !nama || !kelas) {
+                    showToast('NIS, Nama Murid, dan Kelas wajib diisi.');
+                    return;
+                }
+
+                const duplicate = state.murid.find((m) => m.nis === nis && m.nis !== originalNis);
+                if (duplicate) {
+                    showToast('NIS ' + nis + ' sudah terdaftar.');
+                    return;
+                }
+
+                if (originalNis) {
+                    const idx = state.murid.findIndex((m) => m.nis === originalNis);
+                    if (idx !== -1) {
+                        state.murid[idx] = { nis, nama, kelas, waliKelas };
+                    }
+                    state.nilai.forEach((n) => {
+                        if (n.nis === originalNis) {
+                            n.nis = nis;
+                            n.nama = nama;
+                            n.kelas = kelas;
+                        }
+                    });
+                    showToast('Data murid diperbarui.');
+                } else {
+                    state.murid.push({ nis, nama, kelas, waliKelas });
+                    showToast('Murid baru ditambahkan.');
+                }
+
+                saveState();
+                resetMuridForm();
+            }
+
+            function editMuridRecord(nis) {
+                const found = state.murid.find((m) => m.nis === nis);
+                if (!found) return;
+                document.getElementById('editMuridOriginalNis').value = found.nis;
+                document.getElementById('muridNisInput').value = found.nis;
+                document.getElementById('muridNamaInput').value = found.nama;
+                document.getElementById('muridKelasInput').value = found.kelas;
+                document.getElementById('muridWaliInput').value = found.waliKelas || '';
+                document.getElementById('saveMuridBtn').textContent = 'Update Murid';
+                document.getElementById('cancelEditMuridBtn')?.classList.remove('hidden');
+            }
+
+            function deleteMuridRecord(nis) {
+                state.murid = state.murid.filter((m) => m.nis !== nis);
+                saveState();
+                showToast('Data murid dihapus.');
+            }
+
+            function renderAdminMuridTable() {
+                const tbody = document.getElementById('adminMuridTableBody');
+                if (!tbody) return;
+                const classFilter = document.getElementById('adminMuridClassFilter')?.value || '';
+                const rows = state.murid.filter((m) => !classFilter || m.kelas === classFilter);
+
+                if (rows.length === 0) {
+                    tbody.innerHTML =
+                        '<tr><td colspan="5" class="py-5 px-3 text-center text-slate-500 text-xs">Belum ada data murid.</td></tr>';
+                    return;
+                }
+
+                tbody.innerHTML = rows
+                    .map((m) => {
+                        return (
+                            '<tr>' +
+                            '<td class="py-2.5 px-3 font-semibold text-slate-800">' +
+                            escapeHtml(m.nis) +
+                            '</td>' +
+                            '<td class="py-2.5 px-3 text-slate-900 font-medium">' +
+                            escapeHtml(m.nama) +
+                            '</td>' +
+                            '<td class="py-2.5 px-3 text-slate-700">' +
+                            escapeHtml(m.kelas) +
+                            '</td>' +
+                            '<td class="py-2.5 px-3 text-slate-600">' +
+                            escapeHtml(m.waliKelas || '-') +
+                            '</td>' +
+                            '<td class="py-2.5 px-3 whitespace-nowrap"><div class="flex gap-1.5">' +
+                            '<button type="button" onclick="editMuridRecord(\'' +
+                            escapeHtml(m.nis) +
+                            '\')" class="px-2.5 py-1 rounded-lg bg-amber-50 hover:bg-amber-100 text-amber-800 text-xs font-semibold cursor-pointer">Edit</button>' +
+                            '<button type="button" onclick="deleteMuridRecord(\'' +
+                            escapeHtml(m.nis) +
+                            '\')" class="px-2.5 py-1 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-700 text-xs font-semibold cursor-pointer">Hapus</button>' +
+                            '</div></td>' +
+                            '</tr>'
+                        );
+                    })
+                    .join('');
+            }
+
+            function resetGuruForm() {
+                document.getElementById('editGuruOriginalId').value = '';
+                document.getElementById('guruNipInput').value = '';
+                document.getElementById('guruNamaInput').value = '';
+                document.getElementById('guruElemenInput').value = '';
+                document.getElementById('guruPinInput').value = '';
+                document.getElementById('saveGuruBtn').textContent = 'Simpan Guru';
+                document.getElementById('cancelEditGuruBtn')?.classList.add('hidden');
+            }
+
+            function handleSaveGuru(event) {
+                if (event) event.preventDefault();
+                const originalNip = String(document.getElementById('editGuruOriginalId')?.value || '').trim();
+                const nip = String(document.getElementById('guruNipInput')?.value || '').trim();
+                const nama = String(document.getElementById('guruNamaInput')?.value || '').trim();
+                const elemen = String(document.getElementById('guruElemenInput')?.value || '').trim();
+                const pin = String(document.getElementById('guruPinInput')?.value || '').trim() || '1234';
+
+                if (!nip || !nama || !elemen) {
+                    showToast('NIP, Nama Guru, dan Elemen Kompetensi wajib diisi.');
+                    return;
+                }
+
+                if (originalNip) {
+                    const idx = state.guru.findIndex((g) => g.nip === originalNip);
+                    if (idx !== -1) {
+                        state.guru[idx] = { nip, nama, elemen, pin };
+                    }
+                    showToast('Data guru diperbarui.');
+                } else {
+                    state.guru.push({ nip, nama, elemen, pin });
+                    showToast('Guru baru ditambahkan.');
+                }
+
+                saveState();
+                resetGuruForm();
+            }
+
+            function editGuruRecord(nip) {
+                const found = state.guru.find((g) => g.nip === nip);
+                if (!found) return;
+                document.getElementById('editGuruOriginalId').value = found.nip;
+                document.getElementById('guruNipInput').value = found.nip;
+                document.getElementById('guruNamaInput').value = found.nama;
+                document.getElementById('guruElemenInput').value = found.elemen;
+                document.getElementById('guruPinInput').value = found.pin;
+                document.getElementById('saveGuruBtn').textContent = 'Update Guru';
+                document.getElementById('cancelEditGuruBtn')?.classList.remove('hidden');
+            }
+
+            function deleteGuruRecord(nip) {
+                if (state.guru.length <= 1) {
+                    showToast('Minimal harus ada 1 akun guru tersisa.');
+                    return;
+                }
+                state.guru = state.guru.filter((g) => g.nip !== nip);
+                saveState();
+                showToast('Data guru dihapus.');
+            }
+
+            function renderAdminGuruTable() {
+                const tbody = document.getElementById('adminGuruTableBody');
+                if (!tbody) return;
+                tbody.innerHTML = state.guru
+                    .map((g) => {
+                        return (
+                            '<tr>' +
+                            '<td class="py-2.5 px-3 font-semibold text-slate-800">' +
+                            escapeHtml(g.nip) +
+                            '</td>' +
+                            '<td class="py-2.5 px-3 text-slate-900 font-medium">' +
+                            escapeHtml(g.nama) +
+                            '</td>' +
+                            '<td class="py-2.5 px-3 text-slate-700">' +
+                            escapeHtml(g.elemen) +
+                            '</td>' +
+                            '<td class="py-2.5 px-3 text-slate-600 font-mono text-xs">' +
+                            escapeHtml(g.pin) +
+                            '</td>' +
+                            '<td class="py-2.5 px-3 whitespace-nowrap"><div class="flex gap-1.5">' +
+                            '<button type="button" onclick="editGuruRecord(\'' +
+                            escapeHtml(g.nip) +
+                            '\')" class="px-2.5 py-1 rounded-lg bg-amber-50 hover:bg-amber-100 text-amber-800 text-xs font-semibold cursor-pointer">Edit</button>' +
+                            '<button type="button" onclick="deleteGuruRecord(\'' +
+                            escapeHtml(g.nip) +
+                            '\')" class="px-2.5 py-1 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-700 text-xs font-semibold cursor-pointer">Hapus</button>' +
+                            '</div></td>' +
+                            '</tr>'
+                        );
+                    })
+                    .join('');
+            }
+
+            function downloadCsvFile(filename, rows) {
+                const csvBody = rows
+                    .map((row) =>
+                        row
+                            .map((cell) => {
+                                const text = String(cell === undefined || cell === null ? '' : cell);
+                                return '"' + text.replace(/"/g, '""') + '"';
+                            })
+                            .join(',')
+                    )
+                    .join('\r\n');
+                const bom = String.fromCharCode(0xfeff);
+                const blob = new Blob([bom + csvBody], { type: 'text/csv;charset=utf-8;' });
+                const url = URL.createObjectURL(blob);
+                const link = document.createElement('a');
+                link.href = url;
+                link.download = filename;
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+                URL.revokeObjectURL(url);
+            }
+
+            function exportMuridCsv() {
+                downloadCsvFile('Sheet_Murid.csv', [
+                    ['NIS', 'Nama Murid', 'Kelas', 'Wali Kelas'],
+                    ...state.murid.map((m) => [m.nis, m.nama, m.kelas, m.waliKelas])
+                ]);
+                showToast('Sheet_Murid.csv diunduh.');
+            }
+
+            function exportGuruCsv() {
+                downloadCsvFile('Sheet_Guru.csv', [
+                    ['NIP', 'Nama Guru', 'Elemen Kompetensi', 'PIN'],
+                    ...state.guru.map((g) => [g.nip, g.nama, g.elemen, g.pin])
+                ]);
+                showToast('Sheet_Guru.csv diunduh.');
+            }
+
+            function parseCsvRows(csvText) {
+                const text = String(csvText || '').replace(/^\uFEFF/, '');
+                const rows = [];
+                let currentRow = [];
+                let currentCell = '';
+                let inQuotes = false;
+
+                for (let i = 0; i < text.length; i++) {
+                    const ch = text[i];
+                    const next = text[i + 1];
+
+                    if (inQuotes) {
+                        if (ch === '"' && next === '"') {
+                            currentCell += '"';
+                            i++;
+                        } else if (ch === '"') {
+                            inQuotes = false;
+                        } else {
+                            currentCell += ch;
+                        }
+                    } else if (ch === '"') {
+                        inQuotes = true;
+                    } else if (ch === ',') {
+                        currentRow.push(currentCell.trim());
+                        currentCell = '';
+                    } else if (ch === '\r' && next === '\n') {
+                        currentRow.push(currentCell.trim());
+                        rows.push(currentRow);
+                        currentRow = [];
+                        currentCell = '';
+                        i++;
+                    } else if (ch === '\n' || ch === '\r') {
+                        currentRow.push(currentCell.trim());
+                        rows.push(currentRow);
+                        currentRow = [];
+                        currentCell = '';
+                    } else {
+                        currentCell += ch;
+                    }
+                }
+
+                if (currentCell.length > 0 || currentRow.length > 0) {
+                    currentRow.push(currentCell.trim());
+                    rows.push(currentRow);
+                }
+
+                return rows.filter((r) => r.some((cell) => cell !== ''));
+            }
+
+            function handleImportMuridCsv(event) {
+                const input = event?.target;
+                const file = input?.files?.[0];
+                if (!file) return;
+
+                const reader = new FileReader();
+                reader.onload = function (e) {
+                    try {
+                        const rows = parseCsvRows(e.target?.result || '');
+                        if (rows.length === 0) {
+                            showToast('File CSV murid kosong.');
+                            return;
+                        }
+
+                        const firstLower = rows[0].map((c) => String(c).toLowerCase());
+                        const hasHeader =
+                            firstLower[0] === 'nis' ||
+                            firstLower.some((c) => c.includes('nama') || c.includes('kelas'));
+                        const dataRows = hasHeader ? rows.slice(1) : rows;
+
+                        let added = 0;
+                        let updated = 0;
+
+                        dataRows.forEach((cols) => {
+                            const nis = String(cols[0] || '').trim();
+                            const nama = String(cols[1] || '').trim();
+                            const kelas = String(cols[2] || '').trim();
+                            const waliKelas = String(cols[3] || '').trim() || '-';
+
+                            if (!nis || !nama || !kelas) return;
+
+                            const existingIdx = state.murid.findIndex((m) => String(m.nis).trim() === nis);
+                            if (existingIdx !== -1) {
+                                state.murid[existingIdx] = { nis, nama, kelas, waliKelas };
+                                state.nilai.forEach((n) => {
+                                    if (String(n.nis).trim() === nis) {
+                                        n.nama = nama;
+                                        n.kelas = kelas;
+                                    }
+                                });
+                                updated++;
+                            } else {
+                                state.murid.push({ nis, nama, kelas, waliKelas });
+                                added++;
+                            }
+                        });
+
+                        if (added === 0 && updated === 0) {
+                            showToast('Tidak ada baris valid (format: NIS, Nama Murid, Kelas, Wali Kelas).');
+                            return;
+                        }
+
+                        saveState();
+                        showToast('Impor murid selesai: ' + added + ' baru, ' + updated + ' diperbarui.');
+                    } catch (err) {
+                        showToast('Gagal membaca file CSV murid.');
+                    } finally {
+                        if (input) input.value = '';
+                    }
+                };
+                reader.readAsText(file, 'UTF-8');
+            }
+
+            function handleImportGuruCsv(event) {
+                const input = event?.target;
+                const file = input?.files?.[0];
+                if (!file) return;
+
+                const reader = new FileReader();
+                reader.onload = function (e) {
+                    try {
+                        const rows = parseCsvRows(e.target?.result || '');
+                        if (rows.length === 0) {
+                            showToast('File CSV guru kosong.');
+                            return;
+                        }
+
+                        const firstLower = rows[0].map((c) => String(c).toLowerCase());
+                        const hasHeader =
+                            firstLower[0] === 'nip' ||
+                            firstLower.some((c) => c.includes('guru') || c.includes('elemen') || c.includes('pin'));
+                        const dataRows = hasHeader ? rows.slice(1) : rows;
+
+                        let added = 0;
+                        let updated = 0;
+
+                        dataRows.forEach((cols) => {
+                            const nip = String(cols[0] || '').trim();
+                            const nama = String(cols[1] || '').trim();
+                            const elemen = String(cols[2] || '').trim();
+                            const pin = String(cols[3] || '').trim() || '1234';
+
+                            if (!nip || !nama || !elemen) return;
+
+                            const existingIdx = state.guru.findIndex((g) => String(g.nip).trim() === nip);
+                            if (existingIdx !== -1) {
+                                state.guru[existingIdx] = { nip, nama, elemen, pin };
+                                updated++;
+                            } else {
+                                state.guru.push({ nip, nama, elemen, pin });
+                                added++;
+                            }
+                        });
+
+                        if (added === 0 && updated === 0) {
+                            showToast('Tidak ada baris valid (format: NIP, Nama Guru, Elemen Kompetensi, PIN).');
+                            return;
+                        }
+
+                        saveState();
+                        showToast('Impor guru selesai: ' + added + ' baru, ' + updated + ' diperbarui.');
+                    } catch (err) {
+                        showToast('Gagal membaca file CSV guru.');
+                    } finally {
+                        if (input) input.value = '';
+                    }
+                };
+                reader.readAsText(file, 'UTF-8');
+            }
+
+            function exportNilaiCsv() {
+                downloadCsvFile('Sheet_Nilai.csv', [
+                    [
+                        'ID',
+                        'NIS',
+                        'Nama Murid',
+                        'Kelas',
+                        'Semester',
+                        'Elemen Kompetensi',
+                        'NH1',
+                        'NH2',
+                        'NH3',
+                        'ATSgs',
+                        'ATSgn',
+                        'ASAS',
+                        'Mapil',
+                        'KIK',
+                        'Rata-Rata',
+                        'Catatan Guru',
+                        'Link Drive',
+                        'Guru Penginput'
+                    ],
+                    ...state.nilai.map((n) => {
+                        const avg = computeAverage(n);
+                        return [
+                            n.id,
+                            n.nis,
+                            n.nama,
+                            n.kelas,
+                            n.semester,
+                            n.elemenKompetensi,
+                            n.nh1,
+                            n.nh2,
+                            n.nh3,
+                            n.atsgs,
+                            n.atsgn,
+                            n.asas,
+                            n.mapil,
+                            n.kik,
+                            avg === null ? '' : avg.toFixed(2),
+                            n.catatan,
+                            n.linkDrive,
+                            n.guruPenginput
+                        ];
+                    })
+                ]);
+                showToast('Sheet_Nilai.csv diunduh.');
+            }
+
+            function exportAllCsv() {
+                exportMuridCsv();
+                setTimeout(exportGuruCsv, 150);
+                setTimeout(exportNilaiCsv, 300);
+            }
+
+            const APPS_SCRIPT_CODE_GS = [
+                'const DEFAULT_SPREADSHEET_ID = ""; // Opsional: isi ID Spreadsheet, atau biarkan kosong jika terikat ke Spreadsheet',
+                '',
+                'function getTargetSpreadsheet_() {',
+                '  if (DEFAULT_SPREADSHEET_ID) {',
+                '    return SpreadsheetApp.openById(DEFAULT_SPREADSHEET_ID);',
+                '  }',
+                '  return SpreadsheetApp.getActiveSpreadsheet();',
+                '}',
+                '',
+                'function ensureSheet_(ss, name, headers) {',
+                '  let sheet = ss.getSheetByName(name);',
+                '  if (!sheet) {',
+                '    sheet = ss.insertSheet(name);',
+                '  }',
+                '  if (sheet.getLastRow() === 0 && headers && headers.length) {',
+                '    sheet.appendRow(headers);',
+                '  }',
+                '  return sheet;',
+                '}',
+                '',
+                'function doGet(e) {',
+                '  const params = (e && e.parameter) || {};',
+                '  const action = String(params.action || "getAll");',
+                '  const callback = String(params.callback || "").trim();',
+                '  let result = { ok: true, message: "Server EduDrive Google Drive siap" };',
+                '',
+                '  try {',
+                '    if (action === "getAll") {',
+                '      result = { ok: true, data: readAllSheets_() };',
+                '    } else if (action === "getByNis") {',
+                '      const all = readAllSheets_();',
+                '      const nisTarget = String(params.nis || "").trim();',
+                '      result = {',
+                '        ok: true,',
+                '        murid: all.murid.filter(m => String(m.nis).trim() === nisTarget),',
+                '        nilai: all.nilai.filter(n => String(n.nis).trim() === nisTarget)',
+                '      };',
+                '    }',
+                '  } catch (err) {',
+                '    result = { ok: false, message: err.message };',
+                '  }',
+                '',
+                '  const jsonText = JSON.stringify(result);',
+                '  if (callback) {',
+                '    return ContentService.createTextOutput(callback + "(" + jsonText + ")")',
+                '      .setMimeType(ContentService.MimeType.JAVASCRIPT);',
+                '  }',
+                '  return ContentService.createTextOutput(jsonText)',
+                '    .setMimeType(ContentService.MimeType.JSON);',
+                '}',
+                '',
+                'function doPost(e) {',
+                '  try {',
+                '    const raw = (e && e.postData && e.postData.contents) ? e.postData.contents : "{}";',
+                '    const payload = JSON.parse(raw);',
+                '    writeAllSheets_(payload);',
+                '    return ContentService.createTextOutput(JSON.stringify({ ok: true, message: "Tersimpan ke Google Drive" }))',
+                '      .setMimeType(ContentService.MimeType.JSON);',
+                '  } catch (err) {',
+                '    return ContentService.createTextOutput(JSON.stringify({ ok: false, message: err.message }))',
+                '      .setMimeType(ContentService.MimeType.JSON);',
+                '  }',
+                '}',
+                '',
+                'function readAllSheets_() {',
+                '  const ss = getTargetSpreadsheet_();',
+                '  const muridSheet = ensureSheet_(ss, "Murid", ["nis", "nama", "kelas", "waliKelas"]);',
+                '  const guruSheet = ensureSheet_(ss, "Guru", ["nip", "nama", "elemen", "pin"]);',
+                '  const nilaiSheet = ensureSheet_(ss, "Nilai", [',
+                '    "id", "nis", "nama", "kelas", "semester", "elemenKompetensi",',
+                '    "nh1", "nh2", "nh3", "atsgs", "atsgn", "asas", "mapil", "kik",',
+                '    "catatan", "linkDrive", "guruPenginput"',
+                '  ]);',
+                '',
+                '  return {',
+                '    murid: rowsToObjects_(muridSheet.getDataRange().getValues()),',
+                '    guru: rowsToObjects_(guruSheet.getDataRange().getValues()),',
+                '    nilai: rowsToObjects_(nilaiSheet.getDataRange().getValues())',
+                '  };',
+                '}',
+                '',
+                'function writeAllSheets_(payload) {',
+                '  const ss = getTargetSpreadsheet_();',
+                '  if (Array.isArray(payload.murid)) {',
+                '    const s = ensureSheet_(ss, "Murid", ["nis", "nama", "kelas", "waliKelas"]);',
+                '    replaceRows_(s, ["nis", "nama", "kelas", "waliKelas"], payload.murid.map(m => [',
+                '      m.nis || "", m.nama || "", m.kelas || "", m.waliKelas || ""',
+                '    ]));',
+                '  }',
+                '  if (Array.isArray(payload.guru)) {',
+                '    const s = ensureSheet_(ss, "Guru", ["nip", "nama", "elemen", "pin"]);',
+                '    replaceRows_(s, ["nip", "nama", "elemen", "pin"], payload.guru.map(g => [',
+                '      g.nip || "", g.nama || "", g.elemen || "", g.pin || "1234"',
+                '    ]));',
+                '  }',
+                '  if (Array.isArray(payload.nilai)) {',
+                '    const headers = [',
+                '      "id", "nis", "nama", "kelas", "semester", "elemenKompetensi",',
+                '      "nh1", "nh2", "nh3", "atsgs", "atsgn", "asas", "mapil", "kik",',
+                '      "catatan", "linkDrive", "guruPenginput"',
+                '    ];',
+                '    const s = ensureSheet_(ss, "Nilai", headers);',
+                '    replaceRows_(s, headers, payload.nilai.map(n => [',
+                '      n.id || "", n.nis || "", n.nama || "", n.kelas || "",',
+                '      n.semester || "", n.elemenKompetensi || "",',
+                '      n.nh1 ?? "", n.nh2 ?? "", n.nh3 ?? "",',
+                '      n.atsgs ?? "", n.atsgn ?? "", n.asas ?? "",',
+                '      n.mapil ?? "", n.kik ?? "",',
+                '      n.catatan || "", n.linkDrive || "", n.guruPenginput || ""',
+                '    ]));',
+                '  }',
+                '}',
+                '',
+                'function replaceRows_(sheet, headers, bodyRows) {',
+                '  sheet.clearContents();',
+                '  sheet.appendRow(headers);',
+                '  if (bodyRows.length > 0) {',
+                '    sheet.getRange(2, 1, bodyRows.length, headers.length).setValues(bodyRows);',
+                '  }',
+                '}',
+                '',
+                'function rowsToObjects_(values) {',
+                '  if (!values || values.length < 2) return [];',
+                '  const headers = values[0].map(h => String(h || "").trim());',
+                '  return values.slice(1).filter(r => r.some(c => String(c || "").trim() !== "")).map(row => {',
+                '    const obj = {};',
+                '    headers.forEach((h, idx) => { obj[h] = row[idx]; });',
+                '    return obj;',
+                '  });',
+                '}'
+            ].join('\n');
+
+            const APPS_SCRIPT_INDEX_HTML = [
+                '<!DOCTYPE html>',
+                '<html lang="id">',
+                '<head>',
+                '  <meta charset="UTF-8">',
+                '  <title>Portal Nilai Murid</title>',
+                '</head>',
+                '<body style="font-family:sans-serif;padding:20px;">',
+                '  <h2>Cek Nilai Murid (Google Sheets)</h2>',
+                '  <input type="text" id="nisInput" placeholder="Masukkan NIS..." />',
+                '  <button type="button" id="btnCari">Cari</button>',
+                '  <pre id="output"></pre>',
+                '</body>',
+                '</html>'
+            ].join('\n');
+
+            function openGasModal() {
+                document.getElementById('gasModal')?.classList.remove('hidden');
+                switchGasTab(state.activeGasTab || 'code');
+            }
+
+            function closeGasModal() {
+                document.getElementById('gasModal')?.classList.add('hidden');
+            }
+
+            function switchGasTab(mode) {
+                state.activeGasTab = mode === 'html' ? 'html' : 'code';
+                const btnCode = document.getElementById('gasTabCodeGs');
+                const btnHtml = document.getElementById('gasTabIndexHtml');
+                const area = document.getElementById('gasCodeTextarea');
+
+                if (btnCode) {
+                    btnCode.className =
+                        'px-3.5 py-1.5 rounded-xl text-xs font-semibold cursor-pointer ' +
+                        (state.activeGasTab === 'code'
+                            ? 'bg-blue-600 text-white'
+                            : 'bg-slate-100 text-slate-700 hover:bg-slate-200');
+                }
+                if (btnHtml) {
+                    btnHtml.className =
+                        'px-3.5 py-1.5 rounded-xl text-xs font-semibold cursor-pointer ' +
+                        (state.activeGasTab === 'html'
+                            ? 'bg-blue-600 text-white'
+                            : 'bg-slate-100 text-slate-700 hover:bg-slate-200');
+                }
+                if (area) {
+                    area.value =
+                        state.activeGasTab === 'code' ? APPS_SCRIPT_CODE_GS : APPS_SCRIPT_INDEX_HTML;
+                }
+            }
+
+            function copyGasCode() {
+                const area = document.getElementById('gasCodeTextarea');
+                if (!area) return;
+                area.focus();
+                area.select();
+                try {
+                    document.execCommand('copy');
+                    showToast('Kode Google Apps Script disalin ke clipboard.');
+                } catch (err) {
+                    showToast('Silakan salin kode secara manual.');
+                }
+            }
+
+            function refreshAllViews() {
+                populateDemoNisButtons();
+                populateTeacherLoginSelect();
+                populateGradeStudentDropdown();
+                populateTeacherClassFilter();
+                syncTeacherWorkspaceVisibility();
+                syncAdminWorkspaceVisibility();
+                renderStudentPortal();
+                renderTeacherGradesTable();
+                renderAdminDashboard();
+                computeFormLiveAverage();
+            }
+
+            Object.assign(window, {
+                switchTab,
+                openDriveConfigModal,
+                closeDriveConfigModal,
+                handleSaveDriveConfig,
+                testDriveConnection,
+                syncFromDriveServer,
+                pushAllDataToDriveServer,
+                quickSearchNis,
+                handleStudentSearch,
+                renderStudentPortal,
+                openDriveModalById,
+                closeDriveModal,
+                handleTeacherLogin,
+                logoutTeacher,
+                onGradeStudentSelectChange,
+                resetGradeForm,
+                handleSaveGrade,
+                editGradeRecord,
+                deleteGradeRecord,
+                renderTeacherGradesTable,
+                computeFormLiveAverage,
+                handleAdminLogin,
+                logoutAdmin,
+                renderAdminMuridTable,
+                resetMuridForm,
+                handleSaveMurid,
+                editMuridRecord,
+                deleteMuridRecord,
+                resetGuruForm,
+                handleSaveGuru,
+                editGuruRecord,
+                deleteGuruRecord,
+                exportAllCsv,
+                exportMuridCsv,
+                exportGuruCsv,
+                exportNilaiCsv,
+                handleImportMuridCsv,
+                handleImportGuruCsv,
+                openGasModal,
+                closeGasModal,
+                switchGasTab,
+                copyGasCode
+            });
+
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', () => {
+                    refreshSyncBadge();
+                    switchTab(state.activeTab);
+                    if (state.driveConfig.webAppUrl && state.driveConfig.autoSync) {
+                        syncFromDriveServer(false);
+                    }
+                });
+            } else {
+                refreshSyncBadge();
+                switchTab(state.activeTab);
+                if (state.driveConfig.webAppUrl && state.driveConfig.autoSync) {
+                    syncFromDriveServer(false);
+                }
+            }
+        })();
+    </script>
+</body>
+</html>
